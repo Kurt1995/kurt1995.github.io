@@ -1,6 +1,6 @@
 <h1 align="center">Kurt hat gekocht<br>Zucchini-Paprika-Creme mit Leber</h1>
 
-![07zupaleber1.jpg](assets/07zupaleber1.jpg)
+![07zupaleber1.jpg](assets/07-zu-pa-leber-1.jpg)
 
 ### Zutaten für 2 Portionen
 * Zucchini ca. 400 g
@@ -26,7 +26,7 @@
 
 | gerade auf dem Herd | das Gemüse ist püriert und die Leber ist jetzt gar |
 | :---: | :---: |
-| ![07zupaleber2.jpg](assets/07zupaleber2.jpg) | ![07zupaleber3.jpg](assets/07zupaleber3.jpg) |
+| ![07zupaleber2.jpg](assets/07-zu-pa-leber-2.jpg) | ![07zupaleber3.jpg](assets/07-zu-pa-leber-3.jpg) |
 
 1. Die Leber sehr gründlich mit Wasser spülen und beiseite stellen.
 2. Zucchini und Paprika waschen, grob würfeln und mit dem Wasser erhitzen.
@@ -39,15 +39,27 @@
 
 <table>
   <tr>
-    <td><img src="assets/07zupaleber4.jpg" alt="Servieren" width="712"></td>
-    <td align="center"> <i>und so soll es aussehen<br><br>die Creme ist leicht sämig<br><br>die Gewürze sind gleichmäßig vermischt<br><br>Leber und Vollkornpennte sind untergehoben</i></td>
+    <td><img src="assets/07-zu-pa-leber-4.jpg" alt="Servieren" width="712"></td>
+    <td align="center"> <i>und so soll es aussehen<br><br>die Creme ist leicht sämig<br><br>die Gewürze sind gleichmäßig vermischt<br><br>Margarine, Leber und Vollkornpennte sind untergehoben</i></td>
   </tr>
 </table>
 
 | Guten Appetit |
 | :---: |
-| ![07zupaleber5.jpg](assets/07zupaleber5.jpg) |
-| *am Tisch kann mit ein wenig Salz nachgewürzt werden* |
+| ![07zupaleber5.jpg](assets/07-zu-pa-leber-5.jpg) |
+| *ein Nachwürzen mit Salz sollte nicht erforderlich sein* |
+
+---
+
+### Kurt’s Praxis Check: So schmeckt es dann
+
+Cremig, sämig und ein wenig süß. Im Hintergrund eine kräftige Umami Tiefe.  
+Und dann kommt die Leber.  
+Mit jedem Kauen tritt sie stärker hervor und entfaltet ihren typischen Geschmack. Ein überraschendes Erlebnis.  
+Die Vollkornnudeln geben Volumen und eine kleine Getreidenote dazu.  
+Und mit dem nächsten Löffel wiederholt sich das – das mag ich.
+
+---
 
 ### Perplexity's Gesundheits-Check: Warum dieses Gericht punktet
 Dieses Rezept kombiniert Gemüse, Leber und Vollkorn zu einer sehr nährstoffdichten und sättigenden Mahlzeit.
@@ -63,16 +75,6 @@ Fazit: nährstoffreich und sättigend, aber wegen der großen Portion Leber kein
 ### Hinweis: 
 Für Schwangere ist das Gericht wegen der hohen Vitamin A Menge aus Leber nicht geeignet.  
 Für alle anderen gilt: höchstens einmal in 10 Tagen, und an den anderen Tagen keine weitere Leber, Leberwurst oder Vitamin A Präparate. 
-
----
-
-### Kurt’s Praxis Check: So schmeckt es dann
-
-Cremig, sämig und ein wenig süß. Im Hintergrund eine kräftige Umami Tiefe.  
-Und dann kommt die Leber.  
-Mit jedem Kauen tritt sie stärker hervor und entfaltet ihren typischen Geschmack. Ein überraschendes Erlebnis.  
-Die Vollkornnudeln geben Volumen und eine kleine Getreidenote dazu.  
-Und mit dem nächsten Löffel wiederholt sich das – das mag ich.
 
 ---
 
