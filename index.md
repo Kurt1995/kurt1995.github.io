@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td style="padding:6px 8px;"><a href="18-nudel-bayer.html">Tomaten-Schicht-Pfanne "Bayrische Art"</a></td>
-    <td style="padding:6px 8px;"><a href="07-zupaleber.html">Zucchini-Paprika-Creme mit Leber</a></td>
+    <td style="padding:6px 8px;"><a href="07-zu-pa-leber.html">Zucchini-Paprika-Creme mit Leber</a></td>
   </tr>
   <tr>
     <td style="padding:6px 8px;"><a href="18-nudel-provenz.html">Tomaten-Schicht-Pfanne "Provenzalische Art"</a></td>
