@@ -41,7 +41,7 @@
   </tr>
    <tr>
     <td style="padding:6px 8px;"><a href="18-nudel-zucch.html">Tomaten-Schicht-Pfanne "Zucchini"</a></td>
-    <td style="padding:6px 8px;">&nbsp;</a></td>
+    <td style="padding:6px 8px;">&nbsp;</td>
   </tr>
   
   <tr>
