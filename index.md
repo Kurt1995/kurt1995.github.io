@@ -190,7 +190,7 @@ Dieses Kochbuch ist ein Gemeinschaftsprojekt. Die Rezepte und Inhalte wurden ers
 Die genannten KI‑Modelle wirken ausschließlich inhaltlich‑textlich mit. Es besteht keine persönliche oder rechtliche Autorenschaft der Modelle.
 
 ### Haftungsausschluss (Disclaimer)
-Die auf dieser Webseite bereitgestellten Informationen, insbesondere die durch die Mitautorinnen PERPLEXITY, GEMINI, META und COPILOT erstellten Gesundheits‑Checks und Nährwertangaben, dienen der allgemeinen Information.
+Die auf dieser Webseite bereitgestellten Informationen, insbesondere die durch die Mitautorinnen PERPLEXITY, GEMINI, META, QWEN und COPILOT erstellten Gesundheits‑Checks und Nährwertangaben, dienen der allgemeinen Information.
 
 Die berechneten Werte (Kalorien, Eiweiß, Kohlenhydrate, Fett) sind Schätzwerte und können je nach verwendeten Produkten und genauer Zubereitung variieren.
 Die medizinischen und ernährungsphysiologischen Hinweise ersetzen keine fachliche Beratung.
