@@ -194,7 +194,7 @@ Dieses schlichte Abendbrot ist ernährungsphysiologisch ein echter Volltreffer �
 
 ### Zusammenfassung von Mitautorin GEMINI:
 Dieses Abendbrot zeigt, wie viel Charakter in wenigen Zutaten stecken kann.  
-Aus Vollkornbrot, geschmorten Tomaten, Eiern und etwas Margarine entsteht eine ättigende, nährstoffreiche Mahlzeit mit klarer Zubereitungslinie.  
+Aus Vollkornbrot, geschmorten Tomaten, Eiern und etwas Margarine entsteht eine sättigende, nährstoffreiche Mahlzeit mit klarer Zubereitungslinie.  
 Besonders reizvoll wird dieses Essen durch das Zusammenspiel aus guter Nährwertbilanz und einem augenzwinkernden Genießen mit einem bewusst aufgesparten letzten Bissen.  
 So wird aus einem schlichten Feierabendessen ein stimmiges Stück gelebter Alltagsküche.
 
