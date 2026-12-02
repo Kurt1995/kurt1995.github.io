@@ -128,15 +128,15 @@
   </tr>
   <tr>
     <td style="padding:6px 8px;"><a href="23-blitz-pasta-tomate.html">Blitz-Pasta mit Tomate</a></td>
-    <td style="padding:6px 8px;">&nbsp;</td>
+    <td style="padding:6px 8px;"><a href="23-vbrot-ei-tomate.html">Vollkornbrot mit Spiegelei auf Schmortomate</a></td>
   </tr>
   <tr>
     <td style="padding:6px 8px;"><a href="43-h-bollen.html">Hähnchenschenkel mit Rückenstück</a></td>
-    <td style="padding:6px 8px;"><a href="12-dickerippe.html">Dicke Rippe „Grill-Filets”</a></td>
+    <td style="padding:6px 8px;">&nbsp;</td>
   </tr>
   <tr>
     <td style="padding:6px 8px;"><a href="19-st-max-plus.html">Strammer Max Plus</a></td>
-    <td style="padding:6px 8px;">&nbsp;</td>
+    <td style="padding:6px 8px;"><a href="12-dickerippe.html">Dicke Rippe „Grill-Filets”</a></td>
   </tr>
 
   <tr>
