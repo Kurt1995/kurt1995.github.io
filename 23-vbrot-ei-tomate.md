@@ -41,34 +41,18 @@
   </tr>
 </table>
 
-
-
 ---
 
+### GEMINI's Gesundheits-Check: Warum dieses Gericht punktet
 
-
-Cremig, sämig und ein wenig süß. Im Hintergrund eine kräftige Umami Tiefe.  
-Und dann kommt die Leber.  
-Mit jedem Kauen tritt sie stärker hervor und entfaltet ihren typischen Geschmack. Ein überraschendes Erlebnis.  
-Die Vollkornnudeln geben Volumen und eine kleine Getreidenote dazu.  
-Und mit dem nächsten Löffel wiederholt sich das – das mag ich.
-
----
-
-### Perplexity's Gesundheits-Check: Warum dieses Gericht punktet
-Dieses Rezept kombiniert Gemüse, Leber und Vollkorn zu einer sehr nährstoffdichten und sättigenden Mahlzeit.
-- **Sehr viel Vitamin A:** Die Leber liefert viel vorgebildetes Vitamin A, Gemüse ergänzt Beta Carotin.  
-- **Eisen, B12 und Folat:** Die Leber liefert gut verfügbares Eisen, Vitamin B12 und Folat. Vitamin C aus Paprika unterstützt die Eisenaufnahme.
-- **Schonend gegart:** Das Gemüse wird nur kurz aufgekocht und püriert. Das ist besser als langes Kochen, ein Teil des Vitamin C geht trotzdem verloren.
-- **Zink und Eiweiß:** Leber, Vollkorn und Gemüse liefern Zink und viel Eiweiß für Sättigung und Erhalt der Muskulatur.
-- **Fett für die Aufnahme:** Etwas Fett hilft, das fettlösliche Vitamin A besser aufzunehmen.
-- **Vollkorn für Energie:** Die Penne bringen Ballaststoffe und komplexe Kohlenhydrate für langanhaltende Sättigung.
+Dieses schlichte Abendbrot ist ernährungsphysiologisch ein echter Volltreffer – und die Zubereitung macht den Unterschied: 
+ 
+- Mehr Lycopin durch Schmoren: Erst durch das Erhitzen der Tomaten wird der Zellschutz-Farbstoff Lycopin optimal freigesetzt und zusammen mit dem Fett der Margarine vom Körper aufgenommen.  
+- Eiweiß trifft auf Ballaststoffe: Drei Eier liefern hochwertiges Protein, während das kernige Vollkornbrot mit seinen Ballaststoffen den Blutzucker stabil hält und lange sättigt.  
+- Volle Salzkontrolle: Weil erst am Tisch gewürzt wird, bleiben die Tomaten beim Schmoren saftig und die Salzmenge lässt sich bewusst dosieren.  
+- Ehrliche Küche: Vier unverarbeitete Grundzutaten, null Zusatzstoffe – unkomplizierter und nährstoffreicher geht Feierabendessen kaum.  
 
 Fazit: nährstoffreich und sättigend, aber wegen der großen Portion Leber kein leichtes Alltagsgericht.
-
-### Hinweis: 
-Für Schwangere ist das Gericht wegen der hohen Vitamin A Menge aus Leber nicht geeignet.  
-Für alle anderen gilt: höchstens einmal in 10 Tagen, und an den anderen Tagen keine weitere Leber, Leberwurst oder Vitamin A Präparate. 
 
 ---
 
