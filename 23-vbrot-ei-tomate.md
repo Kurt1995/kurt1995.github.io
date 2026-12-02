@@ -36,8 +36,8 @@
 <table>
   <tr>
     <td><img src="assets/23-vbrot-ei-tomate-06.jpg" alt="Geniessen" width="712"></td>
-    <td align="center"> <i>Drei Akteure sind zusammengekommen<br>das Vollkornbrot liefert die Bühne<br>die Tomaten das fröhliche Volk<br>die Eier umschmeicheln alles  –  so mag ich das
-      <br><br>und dann der letzte Bissen, den esse ich ganz<br><br>was vorher schon im Kopf war,<br>passiert jetzt<br><br>das Eigelb breitet sich aus und verwöhnt mit<br>seinem cremigen Geschmack ein letztes Mal</i></td>
+    <td align="center"> <i>Drei Akteure sind zusammengekommen<br>das Vollkornbrot liefert die Bühne<br>die Tomaten das fröhliche Volk<br>die Eier umschmeicheln alles<br>so mag ich das
+      <br><br>und dann der letzte Bissen,<br>den esse ich ganz<br><br>was vorher schon im Kopf war,<br>jetzt passiert es<br><br>das Eigelb breitet sich aus<br>und verwöhnt mit seinem<br>cremigen Geschmack ein letztes Mal</i></td>
   </tr>
 </table>
 
