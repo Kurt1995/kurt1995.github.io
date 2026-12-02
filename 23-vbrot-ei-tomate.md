@@ -35,7 +35,7 @@
 ### Kurt’s Praxis Check: So schmeckt es dann
 <table>
   <tr>
-    <td><img src="assets/23-vbrot-ei-tomate-06.jpg" alt="Geniessen" width="712"></td>
+    <td><img src="assets/23-vbrot-ei-tomate-06.jpg" alt="Geniessen" width="512"></td>
     <td align="center"> <i>Drei Akteure sind zusammengekommen<br>das Vollkornbrot liefert die Bühne<br>die Tomaten das fröhliche Volk<br>die Eier umschmeicheln alles<br>so mag ich das
       <br><br>und dann der letzte Bissen,<br>den esse ich ganz<br><br>was vorher schon im Kopf war,<br>jetzt passiert es<br><br>das Eigelb breitet sich aus<br>und verwöhnt mit seinem<br>cremigen Geschmack ein letztes Mal</i></td>
   </tr>
@@ -47,150 +47,156 @@
 
 Dieses schlichte Abendbrot ist ernährungsphysiologisch ein echter Volltreffer – und die Zubereitung macht den Unterschied: 
  
-- Mehr Lycopin durch Schmoren: Erst durch das Erhitzen der Tomaten wird der Zellschutz-Farbstoff Lycopin optimal freigesetzt und zusammen mit dem Fett der Margarine vom Körper aufgenommen.  
-- Eiweiß trifft auf Ballaststoffe: Drei Eier liefern hochwertiges Protein, während das kernige Vollkornbrot mit seinen Ballaststoffen den Blutzucker stabil hält und lange sättigt.  
-- Volle Salzkontrolle: Weil erst am Tisch gewürzt wird, bleiben die Tomaten beim Schmoren saftig und die Salzmenge lässt sich bewusst dosieren.  
-- Ehrliche Küche: Vier unverarbeitete Grundzutaten, null Zusatzstoffe – unkomplizierter und nährstoffreicher geht Feierabendessen kaum.  
-
-Fazit: nährstoffreich und sättigend, aber wegen der großen Portion Leber kein leichtes Alltagsgericht.
+- **Mehr Lycopin durch Schmoren:** Erst durch das Erhitzen der Tomaten wird der Zellschutz-Farbstoff Lycopin optimal freigesetzt und zusammen mit dem Fett der Margarine vom Körper aufgenommen.  
+- **Eiweiß trifft auf Ballaststoffe:** Drei Eier liefern hochwertiges Protein, während das kernige Vollkornbrot mit seinen Ballaststoffen den Blutzucker stabil hält und lange sättigt.  
+- **Volle Salzkontrolle:** Weil erst am Tisch gewürzt wird, bleiben die Tomaten beim Schmoren saftig und die Salzmenge lässt sich bewusst dosieren.  
+- **Ehrliche Küche:** Vier unverarbeitete Grundzutaten, null Zusatzstoffe – unkomplizierter und nährstoffreicher geht Feierabendessen kaum.  
 
 ---
 
-<h2 style="font-family: sans-serif; font-size: 18px; font-weight: bold; margin-bottom: 5px;">Nährwerte für die gesamte Zutatenmenge</h2>
-<hr style="border: none; border-top: 2px solid #000; margin-bottom: 20px;" />
-
 <h3 style="font-family: sans-serif; font-size: 16px; font-weight: bold; margin-bottom: 10px;">1. Makronährstoffe</h3>
-<table style="width: 800px; border-collapse: collapse; font-family: sans-serif; margin-bottom: 30px;">
+<table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
-    <tr style="background-color: #e6e6e6;">
+    <tr style="border-bottom: 2px solid #000;">
       <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
-      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge gesamt</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge</th>
       <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Anmerkung</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalorien</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 1.470 bis 1.500 kcal</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 595 kcal Leber + ca. 440 kcal Penne (125 g trocken) + ca. 161 kcal Zucchini und Paprika + ca. 287 kcal Margarine (40 g) + ca. 10 kcal Brühe</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 680 kcal</td>
+      <td style="padding: 8px; border: 1px solid #000;">Sättigende Hauptmahlzeit (ca. 227 kcal pro Brotscheibe)</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eiweiß</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 108 bis 112 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich Hähnchenleber (ca. 85 g) + Vollkornpenne (ca. 17 g) + wenig Gemüse (ca. 8 g)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 30 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Hochwertiges Protein aus Eiern und Vollkornbrot</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kohlenhydrate</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 124 bis 129 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">125 g Vollkornpenne (ca. 92 g) + Paprika (ca. 18 g) + Zucchini (ca. 12 g) + Leber und Brühe (ca. 5 g)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 60 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Vorwiegend komplexe Kohlenhydrate aus dem Vollkornbrot</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">davon Zucker</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 22 bis 26 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Natürlich aus Paprika (ca. 13 g) + Zucchini (ca. 10 g) + kleiner Rest aus Penne</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 11 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Natürlicher Fruchtzucker aus 300 g Tomaten und Brot</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Fett (gesamt)</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 60 bis 64 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 32 g aus Margarine (40 g) + ca. 24 g aus Leber + ca. 4 g aus Penne + ca. 2 g aus Gemüse</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 30 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Eigelb und ca. 20 g Margarine</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Gesättigte Fettsäuren</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 15 bis 18 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Überwiegend aus Leber (ca. 8 g) und Margarine (ca. 6 bis 8 g, je nach Sorte)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 9 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Moderater Anteil, abhängig von der verwendeten Margarine</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Ballaststoffe</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 20 bis 23 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Vollkornpenne (ca. 12 g) + Paprika (ca. 6 g) + Zucchini (ca. 4 g)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 15 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Sehr guter Wert durch Vollkornbrot und Tomaten (fördert Sättigung)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Salz</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,1 g + Prise</td>
+      <td style="padding: 8px; border: 1px solid #000;">Grundgehalt aus Brot &amp; Eiern plus Prise am Tisch</td>
     </tr>
   </tbody>
 </table>
 
 <h3 style="font-family: sans-serif; font-size: 16px; font-weight: bold; margin-bottom: 10px;">2. Mikronährstoffe</h3>
-
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
-    <tr style="background-color: #e6e6e6;">
-      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoffe</th>
-      <th style="width: 150px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge gesamt</th>
-      <th style="width: 180px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Deckungsbeitrag / Tag<br>(Erwachsener)</th>
+    <tr style="border-bottom: 2px solid #000;">
+      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge pro Portion</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Deckungsbeitrag pro Tag (Erw.)</th>
       <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Quelle / Hinweis</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A (Retinol)</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 16.000 bis 17.500 µg RE</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 1.650 bis 2.100 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Aus 500 g Hähnchenleber, extrem hoch, Hinweis Schwangerschaft</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A (RAE)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 545 µg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 65–75 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Eigelb, angereicherter Margarine und Tomaten</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 80 bis 100 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 2.000 bis 2.500 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Nur aus Hähnchenleber</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,8 µg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 70 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Starker Lieferant durch die 3 Eier</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eisen</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 45 bis 52 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 450 bis 520 % (Mann) / 300 bis 350 % (Frau)</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hochbioverfügbar aus Hähnchenleber, Vitamin C aus Paprika fördert Aufnahme</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 7,9 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 55–80 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Vollkornbrot &amp; Eigelb; Tomaten fördern die Aufnahme</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Zink</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 25 bis 29 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 250 bis 290 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich Leber, plus Vollkornpenne und Gemüse</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 5,9 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 45–65 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Vollkornbrot und Eigelb für Immunsystem &amp; Stoffwechsel</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Folat (B9)</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 3.000 bis 3.300 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 1.000 bis 1.100 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Überwiegend Leber, Rest Paprika / Zucchini / Penne</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 215 µg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 72 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Gute Kombination aus Eiern, Tomaten und Vollkorn</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin C</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 420 bis 520 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 420 bis 520 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Nach kurzem Aufkochen und Pürieren, aus 300 g roter Paprika + Zucchini + Leber</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 38 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 35–40 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus 300 g Tomaten (schonend mit Deckel geschmort)</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B6</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 5,0 bis 6,0 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 310 bis 430 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Leber + Paprika + Zucchini + Vollkornpenne</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,85 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 55–60 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Vollkornbrot, Tomaten und Eiern</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalium</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 3.200 bis 3.600 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 80 bis 90 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Zucchini + Paprika + Leber + Penne + Brühe</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1.360 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 34 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Tomaten und Vollkornbrot liefern viel Kalium</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Magnesium</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 250 bis 290 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 70 bis 95 %</td>
-      <td style="padding: 8px; border: 1px solid #000;">Vollkornpenne + Leber + Gemüse</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 198 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 57–66 %</td>
+      <td style="padding: 8px; border: 1px solid #000;">Vor allem aus dem kernigen Vollkornbrot</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Beta-Carotin</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 4.800 bis 5.600 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 45 bis 60 % als Vorstufe für Vitamin A</td>
-      <td style="padding: 8px; border: 1px solid #000;">Aus Paprika und Zucchini</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1,6 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">Provitamin A*</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Tomaten; Fett (Margarine) verbessert die Aufnahme</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Lycopin (Bonus)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 10 mg</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">Zellschutz*</td>
+      <td style="padding: 8px; border: 1px solid #000;">Durch Schmoren &amp; Fett optimal für den Körper nutzbar</td>
     </tr>
   </tbody>
 </table>
 
+*Basis: Gesamtportion (3 Scheiben Vollkornbrot ca. 165 g, ca. 300 g Tomaten, 3 Eier Gr. M, ca. 20 g Margarine). Deckungsbeitrag nach D-A-CH-Referenzwerten für Erwachsene (Spanne je nach Geschlecht).*  
+**Für sekundäre Pflanzenstoffe (Beta-Carotin, Lycopin) existieren keine festen Tagesbedarfswerte.*
+
 ---
 
-### Zusammenfassung von Mitautorin Perplexity:
-*Ich teile die Gesamtmenge in 2 Portionen*  
-Mit 700-750 kcal ist das Gericht eine proteinstarke Hauptmahlzeit (mit 55 g Eiweiß aus Leber und Penne).  
-Dabei maximiert diese Gemüse-Leber-Kombo Mikronährstoffe bei bester Bioverfügbarkeit.
-
-> **Tipp für Leberskeptiker:**
-> Durch das Garen bei kleiner Flamme bleibt die Geflügelleber in ihrem Aroma zurückhaltend. <br> Während die Zucchini-Paprika-Creme den ersten Moment am Gaumen bestimmt, tritt die sanfte, braun‑raue Lebernote erst beim Kauen hervor. Ein besonderes Geschmackserlebnis - perfekt für alle, die sich behutsam an Innereien herantasten möchten.
+### Zusammenfassung von Mitautorin GEMINI:
+Dieses Abendbrot zeigt, wie viel Charakter in wenigen Zutaten stecken kann.  
+Aus Vollkornbrot, geschmorten Tomaten, Eiern und etwas Margarine entsteht eine ättigende, nährstoffreiche Mahlzeit mit klarer Zubereitungslinie.  
+Besonders reizvoll wird dieses Essen durch das Zusammenspiel aus guter Nährwertbilanz und einem augenzwinkernden Genießen mit einem bewusst aufgesparten letzten Bissen.  
+So wird aus einem schlichten Feierabendessen ein stimmiges Stück gelebter Alltagsküche.
 
 ---
 
