@@ -1,4 +1,4 @@
-<h1 align="center">Kurt hat gekocht<br>Vollkornbrot mit Spiegelei auf Schmortomate</h1>
+<h1 align="center">Kurt hat gekocht<br>Schmortomaten mit Ei auf Vollkornbr</h1>
 
 ![Zutaten](assets/23-vbrot-ei-tomate-01.jpg)
 
