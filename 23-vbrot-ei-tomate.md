@@ -1,4 +1,4 @@
-<h1 align="center">Kurt hat gekocht<br>Schmortomaten mit Ei auf Vollkornbrot</h1>
+<h1 align="center">Kurt hat gekocht<br>Schmortomate mit Ei auf Vollkornbrot</h1>
 
 ![Zutaten](assets/23-vbrot-ei-tomate-01.jpg)
 
@@ -54,7 +54,7 @@ Dieses schlichte Abendbrot ist ernährungsphysiologisch ein echter Volltreffer �
 
 ---
 
-<h3 style="font-family: sans-serif; font-size: 16px; font-weight: bold; margin-bottom: 10px;">1. Makronährstoffe</h3>
+<h3 style="font-family: sans-serif; font-size: 16px; font-weight: bold; margin-bottom: 10px;">1. Makronährstoffe (geschätzte Werte)</h3>
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
     <tr style="border-bottom: 2px solid #000;">
@@ -107,7 +107,7 @@ Dieses schlichte Abendbrot ist ernährungsphysiologisch ein echter Volltreffer �
   </tbody>
 </table>
 
-<h3 style="font-family: sans-serif; font-size: 16px; font-weight: bold; margin-bottom: 10px;">2. Mikronährstoffe</h3>
+<h3 style="font-family: sans-serif; font-size: 16px; font-weight: bold; margin-bottom: 10px;">2. Mikronährstoffe (geschätzte Werte)</h3>
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
     <tr style="border-bottom: 2px solid #000;">
