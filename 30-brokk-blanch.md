@@ -7,7 +7,7 @@
 **Optimale Vorbereitung durch Blanchieren und Einfrieren**
 
 * Den Brokkoli (ca. 500 g) putzen und in Röschen zerteilen.<br>
-*Hinweis: 500 g ist die Menge, die später für eine Mahlzeit mit 2 Portionen passt.*
+*Hinweis: 500 g ist die Menge, die später für eine Mahlzeit mit 2 Portionen benötigt wird.*
 * Den Stiel schälen und in dünne Scheiben (Brokkoli-Chips) schneiden.
 * Ausreichend Wasser zum Sieden bringen. Kein Salz hinzufügen.
 * Den Brokkoli in das siedende Wasser schütten, untertauchen und gleich wieder entnehmen.
