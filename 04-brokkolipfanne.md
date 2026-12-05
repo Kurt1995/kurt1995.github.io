@@ -18,8 +18,8 @@
 ### 1. Langfristvorbereitung (Meal Prep)
 * **Brokkoli-Vorbereitung:** Den Brokkoli (500 g pro Portion) putzen und in bissgerechte Stücke schneiden.
 * **Brokkoli-Chips:** Die Stiele schälen und in Scheiben schneiden. (Naschen: Brokkoli-Chips sind auch roh lecker)
-* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen, in 500 g Mengen in Gefrierdosen füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md)
-* **Pasta-Vorrat:** Das Blanchier-Wasser salzen. Eine Packung Vollkornpenne (500 g) in das Wasser geben, passend gar kochen, abgießen, kalt abschrecken und in 4 Portionen aufgeteilt ebenfalls einfrieren.
+* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen, in 500-g-Mengen in Gefrierdosen füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md) Eine Dose ergibt ein Rezept für 2 Portionen.
+* **Pasta-Vorrat:** Das Blanchier-Wasser salzen. Eine Packung Vollkornpenne (500 g) in das Wasser geben, passend gar kochen, abgießen, kalt abschrecken und in 4 Portionen à 125 g aufgeteilt ebenfalls einfrieren. Eine Portion ergibt ein Rezept für 2 Portionen.
 * **Schonendes Auftauen:** Am Abend vor dem Verzehr eine Portion Penne und eine Portion Brokkoli in den Kühlschrank stellen.<br>
 
 *Hinweis: Das Gericht schmeckt natürlich auch mit frischem Brokkoli und frisch zubereiteten Vollkorn-Penne*
