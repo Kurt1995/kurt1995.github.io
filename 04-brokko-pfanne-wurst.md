@@ -83,119 +83,154 @@ Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als
 
 ## Energiewerte - Geschätzte Nährwerte pro Portion
 ### Makronährstoffe
+*Annahmen pro Portion: 125 g Vollkornpenne trocken, 250 g Brokkoli, Geflügel-Grill-Würstchen ca. 125 g, 15 g Parmesan, 1 bis 1,5 EL Olivenöl, 1/4 TL Teriyaki-Sauce*
+
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
     <tr style="border-bottom: 2px solid #000;">
-      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
-      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge<br>(für 1 Portion)</th>
-      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Anmerkung</th>
+      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährwert</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Geschätzter Wert pro Portion</th>
+      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Anmerkung / Hauptquelle</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalorien</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 470 kcal</td>
-      <td style="padding: 8px; border: 1px solid #000;">Der Wert ergibt sich hauptsächlich aus der Vollkornpenne und dem Olivenöl</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Energie</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">760 bis 830 kcal</td>
+      <td style="padding: 8px; border: 1px solid #000;">Allein 125 g trockene Penne liefern schon ca. 430 kcal</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eiweiß</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 20,5 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Gute pflanzliche Versorgung durch die Kombination aus Vollkornpenne, Brokkoli und Parmesan</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">40 bis 46 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Penne, Würstchen, Parmesan und Brokkoli</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kohlenhydrate</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 56,5 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Durch die Vollkornpenne</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">90 bis 100 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Größtenteils aus Vollkornpenne, plus Brokkoli</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">davon Zucker</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 6,0 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Natürlich aus Brokkoli &amp; Teriyaki</td>
-    </tr>
-    <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Fett (gesamt)</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 19,0 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Olivenöl und Parmesan</td>
-    </tr>
-    <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Gesättigte Fettsäuren</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 4,5 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Parmesan &amp; Olivenöl</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Fett</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">28 bis 34 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Olivenöl, Würstchen und Parmesan</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Ballaststoffe</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 11,0 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Durch Vollkornpenne &amp; Brokkoli</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">14 bis 17 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Vollkornpenne und Brokkoli</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Salz</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,3 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Ohne das individuelle Nachsalzen am Tisch</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">2,0 bis 3,0 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Ohne zusätzliches Salzen am Tisch, hauptsächlich aus Würstchen und Parmesan</td>
     </tr>
   </tbody>
 </table>
 
+*Hinweis: Geschätzte Werte, keine Laboranalyse. Je nach Würstchen, Parmesanmenge und Ölmenge schwankend. Salz am Tisch nicht enthalten.*
+
 ### Mikronährstoffe (Vitamine & Mineralstoffe)
+*Annahmen pro Portion: 125 g Vollkornpenne trocken, 250 g Brokkoli, Geflügel-Grill-Würstchen ca. 125 g, 15 g Parmesan, 1 bis 1,5 EL Olivenöl, 1/4 TL Teriyaki-Sauce*
+
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
     <tr style="border-bottom: 2px solid #000;">
-      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
-      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge<br>(für 1 Portion)</th>
-      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Deckungsbeitrag pro Tag</th>
+      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Mikronährstoff</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Geschätzter Wert pro Portion</th>
+      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Anmerkung / Hauptquelle</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin C</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 150 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 158 % (Brokkoli ist hier die absolute Hauptfigur)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">130 bis 170 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Sehr hoch, hauptsächlich aus Brokkoli, trotz Kochverlust</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A als<br>Beta-Carotin</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 300 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 30 %</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin K</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">200 bis 280 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Sehr hoch, aus Brokkoli, bei KIMI gefehlt</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,2 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 5 % (Hinweis: B12 kommt fast nur in tierischen Produkten vor.<br>Der minimale Wert stammt aus dem Parmesan.)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Folat</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">110 bis 150 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Brokkoli und Vollkorn, bei KIMI gefehlt</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">B-Vitamine<br>(B2 &amp; B3 / Niacin)</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">B2: ca. 0,35 mg<br>Niacin: ca. 4,3 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">B2: ca. 25 % - Niacin: ca. 31 %<br>(Gute Lieferung durch die Vollkornpenne)</td>
-    </tr>
-    <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin D</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 0 % (Hinweis: In pflanzlichen Lebensmitteln praktisch nicht vorhanden.)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A (Beta-Carotin)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">600 bis 900 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Brokkoli, bei KIMI gefehlt</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalium</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 930 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 23 %</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">1.000 bis 1.300 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Brokkoli und Penne</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Magnesium</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">130 bis 160 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Vollkorn und Brokkoli, bei KIMI gefehlt</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Calcium</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">280 bis 350 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Parmesan und Brokkoli, bei KIMI gefehlt</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eisen</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 3,4 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 34 % (Pflanzliches Eisen, wird durch Vitamin C<br>aus dem Brokkoli besser aufgenommen)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">4,0 bis 5,0 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Penne, Brokkoli und Würstchen</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Zink</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,3 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 21 %</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">3,5 bis 4,5 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Penne und Würstchen</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">1,2 bis 2,0 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Würstchen und Parmesan</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B1</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">0,3 bis 0,5 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Vollkorn</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B6</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">0,5 bis 0,8 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Aus Brokkoli und Geflügel</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin D</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">gering, unter 1 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">Kein Vitamin-D-Lieferant, nur als Hinweis</td>
     </tr>
   </tbody>
 </table>
 
+*Hinweis: Geschätzte Werte, keine Laboranalyse. Je nach Würstchen, Parmesanmenge und Ölmenge schwankend. Salz am Tisch nicht enthalten.*
+
 ---
 
-### Zusammenfassung von KI-Mitautorin Qwen Studio
-Dieses Rezept ist ein Beispiel für effiziente, alltagstaugliche Küche mit System.  
-Anstatt bei jeder Mahlzeit bei Null anzufangen, nutzt es die Vorteile einer durchdachten Langfristvorbereitung.  
-Der Brokkoli, durch kurzes Blanchieren und handwarmes Einfrieren in seiner Textur und Farbe konserviert, behält einen natürlichen Biss und liefert die nötige Frische in die Pfanne.  
-Durch das Vorkochen und Abkühlen der Vollkornpenne bildet sich zusätzlich resistente Stärke, die die Darmgesundheit fördert.  
-Die **Leichte Brokkoli Pfanne** ist ein Gericht, das zeigt, dass Vorratshaltung in der Tiefkühltruhe bei angepasster Zubereitung am Verzehrtag nicht mit Qualitätsverlust einhergehen muss. 
+### Zusammenfassung von KI-Mitautorin KIMI-AI
+Diese Brokkoli-Pfanne ist ungewöhnlich, weil beide Hauptzutaten aus dem Meal-Prep kommen: die vorgekochte Vollkornpenne und der vorbereitete Brokkoli.  
+Dadurch wird der Ablauf am Verzehrtag entspannt.  
+Durch Kochen, Kühlen und späteres Erhitzen der Penne kann zudem etwas resistente Stärke entstehen – ein kleiner Bonus für diese Mahlzeit.  
+Kurz gesagt: Ein cleveres Meal-Prep-Gericht, das nicht nach Vorbereitung schmeckt, sondern nach frischer Pfanne.
+
+---
+
+***Auflösung**
+Ja, das war ein Sensorik-Text.  
+„Je grüner, desto schmeckt es." verbindet beim Brokkoli Farbe mit Geschmack.  
+Die Wiederholungen sagen: Dieser Geschmack liegt erkennbar im Vordergrund. Nicht nur ein bisschen Brokkoli irgendwo im Hintergrund als Beilage, sondern Brokkoli ist die Hauptkomponente.  
+Die Penne will nicht alleine – alleine schmeckt sie fade. Die Würstchen nehmen sie mit.  
+Das ist die Aufforderung an den Esser: Iss die Penne nicht alleine, sondern nimm dir zu jeder Gabel ein Stückchen Wurst (oder Brokkoli) dazu.  
+Teriyaki und Parmesan mussten nichts sagen. Wer Teriyaki kennt, weiß, dass er Süße mitbringt. Wer Parmesan kennt, weiß, dass er Umami und Käse hinzufügt. Die beiden wirken einfach, ohne zu sprechen.*
+.....
+*ja, ja, wenn die Zutaten sprechen könnten ….*
+
 
 ---
 [← Zurück zur Übersicht](index.md)
