@@ -53,7 +53,7 @@
     <td style="padding:6px 8px;"><a href="05-deftige-ksuppe.html">Deftige Kartoffelsuppe</a></td>
   </tr>
   <tr>
-    <td style="padding:6px 8px;"><a href="04-brokko-pfanne-wurst.html">Brokkoli-Pfanne mit Penne und Geflügel-Grill-Würstchen</a></td>
+    <td style="padding:6px 8px;"><a href="04-brokko-pfanne-wurst.html">Brokkoli-Pfanne mit Penne und Geflügelgrillwürstchen</a></td>
     <td style="padding:6px 8px;">Suppe mit Geflügel-Mägen</td>
   </tr>
   <tr>
