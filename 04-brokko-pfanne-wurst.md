@@ -227,7 +227,7 @@ Ja, das war ein Sensorik-Text.
 Die Wiederholungen sagen: Dieser Geschmack liegt erkennbar im Vordergrund. Nicht nur ein bisschen Brokkoli irgendwo im Hintergrund als Beilage, sondern Brokkoli ist die Hauptkomponente.  
 Die Penne will nicht alleine – alleine schmeckt sie fade. Die Würstchen nehmen sie mit und wirken dabei fast wie eine Sauce.  
 Das ist die Aufforderung an den Esser: Iss die Penne nicht alleine, sondern nimm dir zu jeder Gabel ein Stückchen Wurst (oder Brokkoli) dazu.  
-Teriyaki und Parmesan mussten nichts sagen. Wer Teriyaki kennt, weiß, dass er Süße mitbringt. Wer Parmesan kennt, weiß, dass er Umami und Käse hinzufügt. Die beiden wirken einfach, ohne zu sprechen.*
+Teriyaki und Parmesan mussten nichts sagen. Wer Teriyaki kennt, weiß, dass er Süße mitbringt. Wer Parmesan kennt, weiß, dass er Umami und Käse hinzufügt. Die beiden wirken einfach, ohne zu sprechen.*<br>
 .....
 *ja, ja, wenn die Zutaten sprechen könnten ….*
 
