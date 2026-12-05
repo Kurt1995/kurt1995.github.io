@@ -225,7 +225,7 @@ Kurz gesagt: Ein cleveres Meal-Prep-Gericht, das nicht nach Vorbereitung schmeck
 Ja, das war ein Sensorik-Text.  
 „Je grüner, desto schmeckt es." verbindet beim Brokkoli Farbe mit Geschmack.  
 Die Wiederholungen sagen: Dieser Geschmack liegt erkennbar im Vordergrund. Nicht nur ein bisschen Brokkoli irgendwo im Hintergrund als Beilage, sondern Brokkoli ist die Hauptkomponente.  
-Die Penne will nicht alleine – alleine schmeckt sie fade. Die Würstchen nehmen sie mit.  
+Die Penne will nicht alleine – alleine schmeckt sie fade. Die Würstchen nehmen sie mit und wirken dabei fast wie eine Sauce.  
 Das ist die Aufforderung an den Esser: Iss die Penne nicht alleine, sondern nimm dir zu jeder Gabel ein Stückchen Wurst (oder Brokkoli) dazu.  
 Teriyaki und Parmesan mussten nichts sagen. Wer Teriyaki kennt, weiß, dass er Süße mitbringt. Wer Parmesan kennt, weiß, dass er Umami und Käse hinzufügt. Die beiden wirken einfach, ohne zu sprechen.*
 .....
