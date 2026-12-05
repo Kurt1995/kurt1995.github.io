@@ -1,10 +1,11 @@
-<h1 align="center">Kurt hat gekocht<br>Leichte Brokkoli-Pfanne (vegetarisch)</h1>
+<h1 align="center">Kurt hat gekocht<br>Brokkoli Pfanne mit Penne und Geflügel-Grill-Würstchen</h1>
 
-![Zutaten Übersicht](assets/04-brok-pfanne-01.jpg)
+![Zutaten Übersicht](assets/04-brok-pfanne-wurst-01.jpg)
 
 ## Zutaten für 2 Portionen
 * **500 g Brokkoli** (1 Gefrierdose aufgetaut / s. Langfristvorbereitung)
 * **125 g Vollkornpenne** (Trockenmenge / s. Langfristvorbereitung)
+* **Geflügel-Grill-Würstchen** (ca. 250 g)
 * **ca. 30 g Parmesan** (gerieben)
 * **2 EL Olivenöl**
 * **Teriyaki-Sauce** (1/2 Teelöffel) 
@@ -25,30 +26,32 @@
 *Hinweis: Das Gericht schmeckt natürlich auch mit frischem Brokkoli und frisch zubereiteten Vollkorn-Penne*
 
 ### 2. Zubereitung am Verzehrtag
-* **Anbraten:** 2 Esslöffel Olivenöl in einer Wok-Pfanne erhitzen und den aufgetauten Brokkoli hinzugeben.
+* **Die Würstchen:** Die Würstchen in Stücke schneiden und beiseite stellen.
+* **Anbraten:** Das Olivenöl in einer Wok-Pfanne erhitzen und den aufgetauten Brokkoli hinzugeben.
 * **Würzen:** Mit der Teriyaki-Sauce und schwarzem Pfeffer würzen.
 * **Garen:** Auf mittlerer bis großer Flamme für 7 – 10 Minuten schmoren und garen. Dabei mehrmals umrühren.<br>
    *Tipp: Beim Rühren kann man die Festigkeit des Brokkoli erfühlen und den Garprozess passend beenden.*
 * **Vollkornpenne:** Zwischendurch (*aber nicht zu früh, sonst wird sie zäh*) die Penne dazugeben.
+* **Die Würstchenscheiben** hinzugeben.
 
 <table>
   <tr>
-    <td><img src="assets/04-brok-pfanne-02.jpg" alt="Schritt 3"></td>
-    <td><img src="assets/04-brok-pfanne-03.jpg" alt="Schritt 4"></td>
+    <td><img src="assets/04-brok-pfanne-wurst-02.jpg" alt="Schritt 3"></td>
+    <td><img src="assets/04-brok-pfanne-wurst-03.jpg" alt="Schritt 4"></td>
  </tr>
 </table>
 
 * **Abschluss:** Sobald der Brokkoli die gewünschte Weichheit erreicht hat, die Flamme herunterregeln.
 <table>
   <tr>
-    <td><img src="assets/04-brok-pfanne-04.jpg" alt="Schritt 3"></td>
+    <td><img src="assets/04-brok-pfanne-wurst-04.jpg" alt="Schritt 3"></td>
     <td><b>Das Stövchen-Prinzip:</b><br><br>Den feuerfesten Teller auf ein Stövchen stellen.<br>Dies ermöglicht ein langsames, entspanntes Essen, ohne dass die Textur des Brokkoli oder der Geschmack der Mahlzeit durch Abkühlen leiden.</td>
  </tr>
 </table>
 
 * **Servieren:** Am Tisch nach Geschmack mit Salz abschmecken und mit dem geriebenen Parmesan bestreuen.
 
-![brokkolipfanne3.jpg](assets/04-brok-pfanne-05.jpg)
+![brokkolipfanne3.jpg](assets/04-brok-pfanne-wurst-05.jpg)
 
 ---
 
