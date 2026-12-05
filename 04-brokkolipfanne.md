@@ -3,7 +3,7 @@
 ![Zutaten Übersicht](assets/04-brok-pfanne-01.jpg)
 
 ## Zutaten für 2 Portionen
-* **500 g Brokkoli** (aufgetaut / s. Langfristvorbereitung)
+* **500 g Brokkoli** (eine Portion aufgetaut / s. Langfristvorbereitung)
 * **125 g Vollkornpenne** (Trockenmenge / s. Langfristvorbereitung)
 * **ca. 30 g Parmesan** (gerieben)
 * **2 EL Olivenöl**
@@ -133,7 +133,7 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Salz</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,3 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Durch das individuelle Nachsalzen am Tisch</td>
+      <td style="padding: 8px; border: 1px solid #000;">Ohne das individuelle Nachsalzen am Tisch</td>
     </tr>
   </tbody>
 </table>
