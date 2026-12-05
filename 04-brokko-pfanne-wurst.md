@@ -19,7 +19,7 @@
 ### 1. Langfristvorbereitung (Meal Prep)
 * **Brokkoli-Vorbereitung:** Den Brokkoli putzen und in bissgerechte Stücke schneiden.
 * **Brokkoli-Chips:** Die Stiele schälen und in Scheiben schneiden. (Naschen: Brokkoli-Chips sind auch roh lecker)
-* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen.<br>In 500-g-Mengen in Gefrierdosen füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md) &nbsp; Eine Dose ergibt ein Rezept für 2 Portionen.
+* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen.<br>In 500-g-Mengen in Gefrierdosen füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md) &nbsp; Eine Dose wird für ein Rezept mit 2 Portionen benötigt.
 * **Pasta-Vorrat:** Das Blanchier-Wasser salzen. Eine Packung Vollkornpenne (500 g) in das Wasser geben, passend gar kochen, abgießen, kalt abschrecken und in 4 Portionen à 125 g aufgeteilt ebenfalls einfrieren. Eine Portion ergibt ein Rezept für 2 Portionen.
 * **Schonendes Auftauen:** Am Abend vor dem Verzehr eine Portion Penne und eine Gefrierdose mit Brokkoli in den Kühlschrank stellen.<br>
 
@@ -57,10 +57,10 @@
 
 ## Kurt's Praxis Check: So schmeckt es dann 
 Ich lausche einem Gemurmel  
-„Je grüner, desto schmeckt es." ••• „Je grüner, desto schmeckt es.“ ••• „Je grüner .."  
+„Je grüner, desto schmeckt es." • „Je grüner, desto schmeckt es.“ • „Je grüner .."  
 „Aber wir wollen bitte nicht alleine ..“, das waren wohl die Nudeln.  
 „Wir nehmen euch mit, ihr passt gut zu uns Würstchen.“  
-„Je grüner, desto schmeckt es.“ ••• „Je grüner .."  
+„Je grüner, desto schmeckt es.“ • „Je grüner .."  
 Ja, ja, wenn die Zutaten sprechen könnten ..  
 *Eine Erklärung für dieses Gemurmel gibt es am Ende des Rezepts*
 
@@ -76,18 +76,10 @@ Reste 30 Min. ohne Deckel abdampfen lassen, dann abgedeckt in den Kühlschrank (
 
 ---
 
-## Qwen Studio’s Gesundheits-Check: Warum dieses Gericht punktet 
-Ernährung ist selten eine Frage einzelner isolierter Nährstoffe, sondern der Synergie auf dem Teller.  
-Diese Brokkoli-Pfanne ist ein gutes Beispiel dafür, wie einfache Alltagszutaten physiologisch zusammenspielen. 
-* **Stetige Energie ohne Heißhunger:** Die Basis bilden Vollkornpenne und Brokkoli. Beide liefern einen hohen Anteil an Ballaststoffen. Das bedeutet, die Kohlenhydrate werden langsam und gleichmäßig verdaut.<br>
-Der Blutzuckerspiegel bleibt stabil, und die Sättigung hält deutlich länger an als bei Gerichten mit hellem Auszugsmehl. 
-* **Optimierte Bioverfügbarkeit:** Brokkoli ist bekannt für seinen Reichtum an Vitaminen und sekundären Pflanzenstoffen. Viele dieser wertvollen Inhaltsstoffe (wie Vitamin A und K) sind jedoch fettlöslich.<br>
-Das bedeutet, der Körper kann sie nur effizient aufnehmen, wenn gleichzeitig Fett vorhanden ist. Das Olivenöl und der Parmesan in diesem Gericht erfüllen exakt diese Funktion - sie machen die Nährstoffe des Brokkoli erst richtig nutzbar. 
-* **Protein und Geschmack im Gleichgewicht:** Die Kombination aus pflanzlichem Protein der Vollkornpasta, dem Gemüse und dem Parmesan sorgt für eine solide Aminosäuren-Versorgung.<be>
-Gleichzeitig erlaubt die Teriyaki-Sauce zusammen mit dem schwarzen Pfeffer eine intensive Geschmacksführung. Das entlastet die Salzstreuer, da die Würze primär über Umami und Aromen kommt und das Salz individuell am Tisch dosiert werden kann.<br>
-Es ist ein Gericht, das den Körper effizient versorgt, ohne auf Geschmack oder Sättigung zu verzichten.
-Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
-
+## KIMI-AI‘s Gesundheits-Check: Warum dieses Gericht punktet 
+Diese Pfanne ist ein gutes Beispiel für eine ausgewogene Hauptmahlzeit:  
+Vollkornpasta liefert langsam verfügbare Kohlenhydrate, Brokkoli fügt Ballaststoffe und Mikronährstoffe hinzu, und die Geflügel-Würstchen sorgen für Eiweiß.  
+Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als Abrundung dienen.
 
 ## Energiewerte - Geschätzte Nährwerte pro Portion
 ### Makronährstoffe
