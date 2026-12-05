@@ -79,7 +79,7 @@ Reste 30 Min. ohne Deckel abdampfen lassen, dann abgedeckt in den Kühlschrank (
 ## KIMI-AI‘s Gesundheits-Check: Warum dieses Gericht punktet 
 Diese Pfanne ist ein gutes Beispiel für eine ausgewogene Hauptmahlzeit:  
 Vollkornpasta liefert langsam verfügbare Kohlenhydrate, Brokkoli fügt Ballaststoffe und Mikronährstoffe hinzu, und die Geflügel-Würstchen sorgen für Eiweiß.  
-Durch Kochen, Kühlen und späteres Erhitzen der Penne kann zudem etwas resistente Stärke entstehen – ein kleiner Bonus für diese Mahlzeit.
+Durch Kochen, Kühlen und späteres Erhitzen der Penne kann zudem etwas resistente Stärke entstehen – ein kleiner Bonus für diese Mahlzeit.  
 Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als Abrundung dienen.
 
 ## Energiewerte - Geschätzte Nährwerte pro Portion
