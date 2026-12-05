@@ -3,7 +3,7 @@
 ![Zutaten Übersicht](assets/04-brok-pfanne-01.jpg)
 
 ## Zutaten für 2 Portionen
-* **500 g Brokkoli** (aufgetaut / s. Langfristvorbereitung)
+* **500 g Brokkoli** (1 Gefrierdose aufgetaut / s. Langfristvorbereitung)
 * **125 g Vollkornpenne** (Trockenmenge / s. Langfristvorbereitung)
 * **ca. 30 g Parmesan** (gerieben)
 * **2 EL Olivenöl**
