@@ -143,7 +143,7 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
   <thead>
     <tr style="border-bottom: 2px solid #000;">
       <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
-      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge<br>(1 Portion)</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge<br>(für 1 Portion)</th>
       <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Deckungsbeitrag pro Tag</th>
     </tr>
   </thead>
