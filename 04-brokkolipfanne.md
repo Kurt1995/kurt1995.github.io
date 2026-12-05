@@ -161,7 +161,7 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,2 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 5 % (Hinweis: B12 kommt fast nur in tierischen Produkten vor. Der minimale Wert stammt aus dem Parmesan.)</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 5 % (Hinweis: B12 kommt fast nur in tierischen Produkten vor.<br>Der minimale Wert stammt aus dem Parmesan.)</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">B-Vitamine<br>(B2 &amp; B3 / Niacin)</td>
@@ -181,7 +181,7 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eisen</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 3,4 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 34 % (Pflanzliches Eisen, wird durch Vitamin C aus dem Brokkoli besser aufgenommen)</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 34 % (Pflanzliches Eisen, wird durch Vitamin C<br>aus dem Brokkoli besser aufgenommen)</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Zink</td>
