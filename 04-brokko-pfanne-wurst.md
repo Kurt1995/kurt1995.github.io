@@ -221,7 +221,7 @@ Kurz gesagt: Ein cleveres Meal-Prep-Gericht, das nicht nach Vorbereitung schmeck
 
 ---
 
-***Auflösung**
+***Auflösung:**
 Ja, das war ein Sensorik-Text.  
 „Je grüner, desto schmeckt es." verbindet beim Brokkoli Farbe mit Geschmack.  
 Die Wiederholungen sagen: Dieser Geschmack liegt erkennbar im Vordergrund. Nicht nur ein bisschen Brokkoli irgendwo im Hintergrund als Beilage, sondern Brokkoli ist die Hauptkomponente.  
