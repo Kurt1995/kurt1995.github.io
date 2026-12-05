@@ -62,6 +62,7 @@ Ich lausche einem Gemurmel
 „Wir nehmen euch mit, ihr passt gut zu uns Würstchen.“  
 „Je grüner, desto schmeckt es.“ &nbsp; „Je grüner .."  
 Ja, ja, wenn die Zutaten sprechen könnten ..  
+
 *Eine Erklärung für dieses Gemurmel gibt es am Ende des Rezepts*
 
 ---
