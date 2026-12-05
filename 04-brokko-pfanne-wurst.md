@@ -1,4 +1,4 @@
-<h1 align="center">Kurt hat gekocht<br>Brokkoli Pfanne mit Penne und Geflügel-Grill-Würstchen</h1>
+<h1 align="center">Kurt hat gekocht<br>Brokkoli Pfanne mit Penne und Geflügelgrillwürstchen</h1>
 
 ![Zutaten Übersicht](assets/04-brok-pfanne-wurst-01.jpg)
 
