@@ -79,6 +79,7 @@ Reste 30 Min. ohne Deckel abdampfen lassen, dann abgedeckt in den Kühlschrank (
 ## KIMI-AI‘s Gesundheits-Check: Warum dieses Gericht punktet 
 Diese Pfanne ist ein gutes Beispiel für eine ausgewogene Hauptmahlzeit:  
 Vollkornpasta liefert langsam verfügbare Kohlenhydrate, Brokkoli fügt Ballaststoffe und Mikronährstoffe hinzu, und die Geflügel-Würstchen sorgen für Eiweiß.  
+Durch Kochen, Kühlen und späteres Erhitzen der Penne kann zudem etwas resistente Stärke entstehen – ein kleiner Bonus für diese Mahlzeit.
 Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als Abrundung dienen.
 
 ## Energiewerte - Geschätzte Nährwerte pro Portion
@@ -214,20 +215,20 @@ Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als
 ---
 
 ### Zusammenfassung von KI-Mitautorin KIMI-AI
-Diese Brokkoli-Pfanne ist ungewöhnlich, weil beide Hauptzutaten aus dem Meal-Prep kommen: die vorgekochte Vollkornpenne und der vorbereitete Brokkoli.  
-Dadurch wird der Ablauf am Verzehrtag entspannt.  
-Durch Kochen, Kühlen und späteres Erhitzen der Penne kann zudem etwas resistente Stärke entstehen – ein kleiner Bonus für diese Mahlzeit.  
-Kurz gesagt: Ein cleveres Meal-Prep-Gericht, das nicht nach Vorbereitung schmeckt, sondern nach frischer Pfanne.
+Diese Brokkoli-Pfanne ist ungewöhnlich, weil beide Hauptzutaten aus dem Meal-Prep kommen: der vorbereitete Brokkoli und die vorgekochte Vollkornpenne.  
+Dadurch wird der Ablauf am Verzehrtag ungewöhnlich, aber entspannt.    
+Kurz gesagt: Ein cleveres Meal-Prep-Gericht, das nicht nach Vorgekocht schmeckt, sondern nach frischer Pfanne.
 
 ---
 
 ***Auflösung:**
 Ja, das war ein Sensorik-Text.  
 „Je grüner, desto schmeckt es." verbindet beim Brokkoli Farbe mit Geschmack.  
-Die Wiederholungen sagen: Dieser Geschmack liegt erkennbar im Vordergrund. Nicht nur ein bisschen Brokkoli irgendwo im Hintergrund als Beilage, sondern Brokkoli ist die Hauptkomponente.  
+Die Wiederholungen sagen: Dieser Geschmack liegt erkennbar im Vordergrund. Nicht nur ein bisschen Brokkoli irgendwo als Beilage, sondern Brokkoli ist die Hauptkomponente.  
 Die Penne will nicht alleine – alleine schmeckt sie fade. Die Würstchen nehmen sie mit und wirken dabei fast wie eine Sauce.  
 Das ist die Aufforderung an den Esser: Iss die Penne nicht alleine, sondern nimm dir zu jeder Gabel ein Stückchen Wurst (oder Brokkoli) dazu.  
-Teriyaki und Parmesan mussten nichts sagen. Wer Teriyaki kennt, weiß, dass er Süße mitbringt. Wer Parmesan kennt, weiß, dass er Umami und Käse hinzufügt. Die beiden wirken einfach, ohne zu sprechen.*<br>
+Teriyaki und Parmesan mussten nichts sagen. Wer Teriyaki kennt, weiß, dass er Süße mitbringt. Wer Parmesan kennt, weiß, dass er Umami und Käse hinzufügt. Die beiden wirken einfach, ohne zu sprechen.*
+<br>
 &nbsp; ..... &nbsp; *ja, ja, wenn die Zutaten sprechen könnten*
 
 
