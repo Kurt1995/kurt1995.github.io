@@ -25,11 +25,11 @@
 *Hinweis: Das Gericht schmeckt natürlich auch mit frischem Brokkoli und frisch zubereiteten Vollkorn-Penne*
 
 ### 2. Zubereitung am Verzehrtag
-1. **Anbraten:** 2 Esslöffel Olivenöl in einer Wok-Pfanne erhitzen und den aufgetauten Brokkoli hinzugeben.
-2. **Würzen:** Mit der Teriyaki-Sauce und schwarzem Pfeffer würzen.
-3. **Garen:** Auf mittlerer bis großer Flamme für 7 – 10 Minuten schmoren und garen. Dabei mehrmals umrühren.<br>
+* **Anbraten:** 2 Esslöffel Olivenöl in einer Wok-Pfanne erhitzen und den aufgetauten Brokkoli hinzugeben.
+* **Würzen:** Mit der Teriyaki-Sauce und schwarzem Pfeffer würzen.
+* **Garen:** Auf mittlerer bis großer Flamme für 7 – 10 Minuten schmoren und garen. Dabei mehrmals umrühren.<br>
    *Tipp: Beim Rühren kann man die Festigkeit des Brokkoli erfühlen und den Garprozess passend beenden.*
-4. **Vollkornpenne:** Zwischendurch (*aber nicht zu früh, sonst wird sie zäh*) die Penne dazugeben.
+* **Vollkornpenne:** Zwischendurch (*aber nicht zu früh, sonst wird sie zäh*) die Penne dazugeben.
 
 <table>
   <tr>
@@ -38,7 +38,7 @@
  </tr>
 </table>
 
-5. **Abschluss:** Sobald der Brokkoli die gewünschte Weichheit erreicht hat, die Flamme herunterregeln.
+* **Abschluss:** Sobald der Brokkoli die gewünschte Weichheit erreicht hat, die Flamme herunterregeln.
 <table>
   <tr>
     <td><img src="assets/04-brok-pfanne-04.jpg" alt="Schritt 3"></td>
@@ -46,7 +46,7 @@
  </tr>
 </table>
 
-6. **Servieren:** Am Tisch nach Geschmack mit Salz abschmecken und mit dem geriebenen Parmesan bestreuen.
+* **Servieren:** Am Tisch nach Geschmack mit Salz abschmecken und mit dem geriebenen Parmesan bestreuen.
 
 ![brokkolipfanne3.jpg](assets/04-brok-pfanne-05.jpg)
 
