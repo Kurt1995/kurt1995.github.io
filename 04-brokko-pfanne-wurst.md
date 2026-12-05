@@ -56,11 +56,13 @@
 ---
 
 ## Kurt's Praxis Check: So schmeckt es dann 
-Der Brokkoli mit seinem knackigen Biss und dem intensiven Gemüsegeschmack ist die Hauptfigur.  
-Die Penne geben Fülle und einen getreidigen Hintergrund.  
-Der Parmesan liefert Umami und eine leichte Käsenote.  
-Im Hintergrund wirkt die Teriyaki Sauce und unterstützt den Brokkoli mit ein wenig Süße.  
-Macht gut satt, ohne schwer zu liegen. 
+Ich lausche einem Gemurmel  
+„Je grüner, desto schmeckt es." ••• „Je grüner, desto schmeckt es.“ ••• „Je grüner .."  
+„Aber wir wollen bitte nicht alleine ..“, das waren wohl die Nudeln.  
+„Wir nehmen euch mit, ihr passt gut zu uns Würstchen.“  
+„Je grüner, desto schmeckt es.“ ••• „Je grüner .."  
+Ja, ja, wenn die Zutaten sprechen könnten ..  
+*Eine Erklärung für dieses Gemurmel gibt es am Ende des Rezepts*
 
 ---
 
