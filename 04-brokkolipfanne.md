@@ -3,7 +3,7 @@
 ![Zutaten Übersicht](assets/04-brok-pfanne-01.jpg)
 
 ## Zutaten für 2 Portionen
-* **500 g Brokkoli** (eine Portion aufgetaut / s. Langfristvorbereitung)
+* **500 g Brokkoli** (aufgetaut / s. Langfristvorbereitung)
 * **125 g Vollkornpenne** (Trockenmenge / s. Langfristvorbereitung)
 * **ca. 30 g Parmesan** (gerieben)
 * **2 EL Olivenöl**
@@ -18,7 +18,7 @@
 ### 1. Langfristvorbereitung (Meal Prep)
 * **Brokkoli-Vorbereitung:** Den Brokkoli (500 g pro Portion) putzen und in bissgerechte Stücke schneiden.
 * **Brokkoli-Chips:** Die Stiele schälen und in Scheiben schneiden. (Naschen: Brokkoli-Chips sind auch roh lecker)
-* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen, in eine Gefrierdose füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md)
+* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen, in 500 g Mengen in Gefrierdosen füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md)
 * **Pasta-Vorrat:** Das Blanchier-Wasser salzen. Eine Packung Vollkornpenne (500 g) in das Wasser geben, passend gar kochen, abgießen, kalt abschrecken und in 4 Portionen aufgeteilt ebenfalls einfrieren.
 * **Schonendes Auftauen:** Am Abend vor dem Verzehr eine Portion Penne und eine Portion Brokkoli in den Kühlschrank stellen.<br>
 
