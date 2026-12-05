@@ -21,25 +21,40 @@
 * **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen, in eine Gefrierdose füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md)
 * **Pasta-Vorrat:** Das Blanchier-Wasser salzen. Eine Packung Vollkornpenne (500 g) in das Wasser geben, passend gar kochen, abgießen, kalt abschrecken und in 4 Portionen aufgeteilt ebenfalls einfrieren.
 * **Schonendes Auftauen:** Am Abend vor dem Verzehr eine Portion Penne und eine Portion Brokkoli in den Kühlschrank stellen.<br>
+
 *Hinweis: Das Gericht schmeckt natürlich auch mit frischem Brokkoli und frisch zubereiteten Vollkorn-Penne*
 
 ### 2. Zubereitung am Verzehrtag
 1. **Anbraten:** 2 Esslöffel Olivenöl in einer Wok-Pfanne erhitzen und den aufgetauten Brokkoli hinzugeben.
-2. **Würzen:** Mit einigen Spritzern Teriyaki-Sauce, schwarzem Pfeffer und Fondor würzen.
-3. **Garen:** Auf mittlerer Flamme für 7–10 Minuten schmoren und garen. Dabei mehrmals umrühren.<br>
+2. **Würzen:** Mit der Teriyaki-Sauce und schwarzem Pfeffer würzen.
+3. **Garen:** Auf mittlerer bis großer Flamme für 7 – 10 Minuten schmoren und garen. Dabei mehrmals umrühren.<br>
    *Tipp: Beim Rühren kann man die Festigkeit des Brokkoli erfühlen und den Garprozess passend beenden.*
 4. **Vollkornpenne:** Zwischendurch (*aber nicht zu früh, sonst wird sie zäh*) die Penne dazugeben.
-5. **Abschluss:** Sobald der Brokkoli die gewünschte Weichheit erreicht hat, die Flamme herunterregeln.
-6. **Servieren:** Auf einem vorgewärmten Teller anrichten und mit dem geriebenen Parmesan bestreuen.
-7. **Das Stövchen-Prinzip:** Den feuerfesten Teller auf ein Stövchen stellen. Dies ermöglicht ein langsames, entspanntes Essen, ohne dass Textur und Geschmack durch Abkühlen leiden.
-<br>
 
-![brokkolipfanne3.jpg](assets/04brokkolipfanne3.jpg)
-<br>
+<table>
+  <tr>
+    <td><img src="assets/04-brok-pfanne-02.jpg" alt="Schritt 3"></td>
+    <td><img src="assets/04-brok-pfanne-03.jpg" alt="Schritt 4"></td>
+ </tr>
+</table>
+
+5. **Abschluss:** Sobald der Brokkoli die gewünschte Weichheit erreicht hat, die Flamme herunterregeln.
+<table>
+  <tr>
+    <td><img src="assets/04-brok-pfanne-04.jpg" alt="Schritt 3"></td>
+    <td><b>Das Stövchen-Prinzip:</b><br><br>Den feuerfesten Teller auf ein Stövchen stellen.<br>Dies ermöglicht ein langsames, entspanntes Essen, ohne dass die Textur des Brokkoli und der Geschmack der Mahlzeit durch Abkühlen leiden.</td>
+ </tr>
+</table>
+
+6. **Servieren:** Am Tisch mit Salz abschmecken und mit dem geriebenen Parmesan bestreuen.
+
+![brokkolipfanne3.jpg](assets/04-brok-pfanne-05.jpg)
+
+---
 
 | und am Abend | ein Süppchen |
 | :---: | :--- |
-| ![brokkolipfanne4.jpg](assets/04brokkolipfanne4.jpg) | **Am Abend schmeckt ein Rest als Süppchen.** <br><br> Sollte von der Brokkoli-Pfanne etwas übrig bleiben, lässt sich daraus mit minimalem Aufwand eine leichte Abendvariante zaubern. <br><br> **Schnelle Zubereitung:** <br> • **Basis**: Die verbliebenen Reste in eine Suppenschale geben (und evtl. mit ein paar Fleischwürfelchen - z.B. Grillreste ergänzen). <br> • **Aufgießen**: Mit heißer Brühe aufgießen und servieren. |
+| ![brokkolipfanne4.jpg](assets/04-brok-pfanne-06.jpg) | **Am Abend schmeckt ein Rest als Süppchen.** <br><br> Sollte von der Brokkoli-Pfanne etwas übrig bleiben, lässt sich daraus mit minimalem Aufwand eine leichte Abendvariante zaubern. <br><br> **Schnelle Zubereitung:** <br> • **Basis**: Die verbliebenen Reste in eine Suppenschale geben (und evtl. mit ein paar Fleischwürfelchen - z.B. Grillreste ergänzen). <br> • **Aufgießen**: Mit heißer Brühe aufgießen und servieren. |
 
 *Hinweis bei Resten mit Gemüse + Nudeln:  
 Reste 30 Min. ohne Deckel abdampfen lassen, dann abgedeckt in den Kühlschrank (max. 24h). Abends mit sprudelnd kochender Brühe aufgießen, 2-3 Min. ziehen lassen, gut umrühren - bis es durchgehend dampfend heiß ist (>70°C).  
