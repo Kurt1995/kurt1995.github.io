@@ -154,7 +154,7 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
       <td style="padding: 8px; border: 1px solid #000;">ca. 158 % (Brokkoli ist hier die absolute Hauptfigur)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A<br>(als Beta-Carotin)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A als<br>Beta-Carotin</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 300 µg</td>
       <td style="padding: 8px; border: 1px solid #000;">ca. 30 %</td>
     </tr>
