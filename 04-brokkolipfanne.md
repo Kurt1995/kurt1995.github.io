@@ -1,13 +1,15 @@
-<h1 align="center">Kurt hat gekocht<br>Schnelle Brokkoli-Pfanne (vegetarisch)</h1>
+<h1 align="center">Kurt hat gekocht<br>Leichte Brokkoli-Pfanne (vegetarisch)</h1>
 
-![Zutaten Übersicht](assets/04brokkolipfanne1.jpg)
+![Zutaten Übersicht](assets/04-brok-pfanne-01.jpg)
 
 ## Zutaten
-* **500 g Brokkoli** (aufgetaut)
-* **125 g Vollkornpenne** (Trockenmenge)
-* **ca. 20 g Parmesan** (gerieben)
+* **500 g Brokkoli** (aufgetaut / s. Langfristvorbereitung)
+* **125 g Vollkornpenne** (Trockenmenge / s. Langfristvorbereitung)
+* **ca. 30 g Parmesan** (gerieben)
 * **2 EL Olivenöl**
-* **Gewürze:** Schwarzer Pfeffer, Teriyaki-Sauce, Fondor-Gewürzmischung
+* **Teriyaki-Sauce** (1/2 Teelöffel) 
+* **Schwarzer Pfeffer** (eine gute Prise) 
+* **Salz** (das Salz wird erst am Tisch hinzugefügt)
 
 ---
 
@@ -16,9 +18,10 @@
 ### 1. Langfristvorbereitung (Meal Prep)
 * **Brokkoli-Vorbereitung:** Den Brokkoli (500 g pro Portion) putzen und in bissgerechte Stücke schneiden.
 * **Brokkoli-Chips:** Die Stiele schälen und in Scheiben schneiden. (Naschen: Brokkoli-Chips sind auch roh lecker)
-* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen, in eine Gefrierdose geben und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md)
+* **Blanchieren & Einfrieren:** Den Brokkoli nur Sekunden in ungesalzenem Wasser blanchieren, mit einem Schaumlöffel entnehmen, in eine Gefrierdose füllen und noch handwarm einfrieren. &nbsp; [(das Blanchieren anschauen)](30-brokk-blanch.md)
 * **Pasta-Vorrat:** Das Blanchier-Wasser salzen. Eine Packung Vollkornpenne (500 g) in das Wasser geben, passend gar kochen, abgießen, kalt abschrecken und in 4 Portionen aufgeteilt ebenfalls einfrieren.
-* **Schonendes Auftauen:** Am Abend vor dem Verzehr eine Portion Penne und eine Portion Brokkoli in den Kühlschrank stellen.
+* **Schonendes Auftauen:** Am Abend vor dem Verzehr eine Portion Penne und eine Portion Brokkoli in den Kühlschrank stellen.<br>
+*Hinweis: Das Gericht schmeckt natürlich auch mit frischem Brokkoli und frisch zubereiteten Vollkorn-Penne*
 
 ### 2. Zubereitung am Verzehrtag
 1. **Anbraten:** 2 Esslöffel Olivenöl in einer Wok-Pfanne erhitzen und den aufgetauten Brokkoli hinzugeben.
