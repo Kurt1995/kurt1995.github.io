@@ -2,7 +2,7 @@
 
 ![Zutaten Übersicht](assets/04-brok-pfanne-01.jpg)
 
-## Zutaten
+## Zutaten für 2 Portionen
 * **500 g Brokkoli** (aufgetaut / s. Langfristvorbereitung)
 * **125 g Vollkornpenne** (Trockenmenge / s. Langfristvorbereitung)
 * **ca. 30 g Parmesan** (gerieben)
@@ -42,13 +42,22 @@
 <table>
   <tr>
     <td><img src="assets/04-brok-pfanne-04.jpg" alt="Schritt 3"></td>
-    <td><b>Das Stövchen-Prinzip:</b><br><br>Den feuerfesten Teller auf ein Stövchen stellen.<br>Dies ermöglicht ein langsames, entspanntes Essen, ohne dass die Textur des Brokkoli und der Geschmack der Mahlzeit durch Abkühlen leiden.</td>
+    <td><b>Das Stövchen-Prinzip:</b><br><br>Den feuerfesten Teller auf ein Stövchen stellen.<br>Dies ermöglicht ein langsames, entspanntes Essen, ohne dass die Textur des Brokkoli oder der Geschmack der Mahlzeit durch Abkühlen leiden.</td>
  </tr>
 </table>
 
 6. **Servieren:** Am Tisch mit Salz abschmecken und mit dem geriebenen Parmesan bestreuen.
 
 ![brokkolipfanne3.jpg](assets/04-brok-pfanne-05.jpg)
+
+---
+
+## Kurt's Praxis Check: So schmeckt es dann 
+Der Brokkoli mit seinem knackigen Biss und dem intensiven Gemüsegeschmack ist die Hauptfigur.  
+Die Penne geben Fülle und einen getreidigen Hintergrund.  
+Der Parmesan liefert Umami und eine leichte Käsenote.  
+Im Hintergrund wirkt die Teriyaki Sauce und unterstützt den Brokkoli mit ein wenig Süße.  
+Macht gut satt, ohne schwer zu liegen. 
 
 ---
 
@@ -62,21 +71,72 @@ Reste 30 Min. ohne Deckel abdampfen lassen, dann abgedeckt in den Kühlschrank (
 
 ---
 
-## GEMINIS Gesundheits-Check: Warum dieses Gericht punktet
+## Qwen Studio’s Gesundheits-Check: Warum dieses Gericht punktet 
+Ernährung ist selten eine Frage einzelner isolierter Nährstoffe, sondern der Synergie auf dem Teller.  
+Diese Brokkoli-Pfanne ist ein gutes Beispiel dafür, wie einfache Alltagszutaten physiologisch zusammenspielen. 
+* **Stetige Energie ohne Heißhunger:** Die Basis bilden Vollkornpenne und Brokkoli. Beide liefern einen hohen Anteil an Ballaststoffen. Das bedeutet, die Kohlenhydrate werden langsam und gleichmäßig verdaut.<br>
+Der Blutzuckerspiegel bleibt stabil, und die Sättigung hält deutlich länger an als bei Gerichten mit hellem Auszugsmehl. 
+* **Optimierte Bioverfügbarkeit:** Brokkoli ist bekannt für seinen Reichtum an Vitaminen und sekundären Pflanzenstoffen. Viele dieser wertvollen Inhaltsstoffe (wie Vitamin A und K) sind jedoch fettlöslich.<br>
+Das bedeutet, der Körper kann sie nur effizient aufnehmen, wenn gleichzeitig Fett vorhanden ist. Das Olivenöl und der Parmesan in diesem Gericht erfüllen exakt diese Funktion - sie machen die Nährstoffe des Brokkoli erst richtig nutzbar. 
+* **Protein und Geschmack im Gleichgewicht:** Die Kombination aus pflanzlichem Protein der Vollkornpasta, dem Gemüse und dem Parmesan sorgt für eine solide Aminosäuren-Versorgung.<be>
+Gleichzeitig erlaubt die Teriyaki-Sauce zusammen mit dem schwarzen Pfeffer eine intensive Geschmacksführung. Das entlastet die Salzstreuer, da die Würze primär über Umami und Aromen kommt und das Salz individuell am Tisch dosiert werden kann.<br>
+Es ist ein Gericht, das den Körper effizient versorgt, ohne auf Geschmack oder Sättigung zu verzichten.
+Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
 
-* **Sulforaphan-Power:** Brokkoli ist eine der besten Quellen für Senföle (Sulforaphan), die stark antioxidativ wirken und die Entgiftungsenzyme der Leber unterstützen.
-* **Resistente Stärke:** Durch das Vorkochen und anschließende Einfrieren der Penne entsteht durch Retrogradation resistente Stärke. Diese wirkt wie ein Ballaststoff: Sie hält den Blutzuckerspiegel stabil, füttert die gesunden Darmbakterien und reduziert die tatsächlich aufgenommene Kalorienmenge der Pasta ein wenig.
-* **Vitaminkonservierung:** Durch das kurze Blanchieren bleiben die hitzeempfindlichen Vitamine (besonders Vitamin C und Folsäure) im Brokkoli fast vollständig erhalten.
-* **Ballaststoffe:** Die 500 g Brokkoli liefern zusammen mit der Vollkornpasta eine enorme Menge an Ballaststoffen für eine langanhaltende Sättigung und einen stabilen Blutzuckerspiegel.
-* **Vitamin-K:** Die Kombination aus Brokkoli (Vitamin K) und dem Kalzium aus dem Parmesan ist ideal für den Knochenerhalt.
-* **Synergie der Zutaten:** Das hochwertige Olivenöl sorgt dafür, dass die fettlöslichen Vitamine des Gemüses optimal aufgenommen werden.
-* **Slow Eating:** Das Warmhalten durch ein Stövchen unterstützt ein langsames, gesundes Essen.
 
-### Energiewert dieser Mahlzeit
-* **Brennwert:** ca. 650 kcal (2.720 kJ)
-* **Eiweiß:** ca. 32 g
-* **Kohlenhydrate:** ca. 80 g
-* **Fett:** ca. 20 g (primär durch die 2 EL hochwertiges Olivenöl)
+## Energiewerte - Geschätzte Nährwerte pro Portion
+### Makronährstoffe
+<table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
+  <thead>
+    <tr style="border-bottom: 2px solid #000;">
+      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge (für 1 Portion)</th>
+      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Anmerkung</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalorien</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 470 kcal</td>
+      <td style="padding: 8px; border: 1px solid #000;">Der Wert ergibt sich hauptsächlich aus der Vollkornpenne und dem Olivenöl</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eiweiß</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 20,5 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Gute pflanzliche Versorgung durch die Kombination aus Vollkornpenne, Brokkoli und Parmesan</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kohlenhydrate</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 56,5 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Durch die Vollkornpenne</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">davon Zucker</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 6,0 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Natürlich aus Brokkoli &amp; Teriyaki</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Fett (gesamt)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 19,0 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Olivenöl und Parmesan</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Gesättigte Fettsäuren</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 4,5 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Parmesan &amp; Olivenöl</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Ballaststoffe</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 11,0 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Durch Vollkornpenne &amp; Brokkoli</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Salz</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,3 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Durch das individuelle Nachsalzen am Tisch</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
