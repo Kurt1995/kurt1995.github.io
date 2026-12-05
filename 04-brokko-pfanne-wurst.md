@@ -8,7 +8,7 @@
 * **Geflügel-Grill-Würstchen** (ca. 250 g)
 * **ca. 30 g Parmesan** (gerieben)
 * **2 EL Olivenöl**
-* **Teriyaki-Sauce** (1/2 Teelöffel) 
+* **Teriyaki-Sauce** (1/2 Teelöffel für das Rezept, ca. 1/4 TL pro Portion)) 
 * **Schwarzer Pfeffer** (eine gute Prise) 
 * **Salz** (das Salz wird erst am Tisch hinzugefügt)
 
@@ -57,10 +57,10 @@
 
 ## Kurt's Praxis Check: So schmeckt es dann 
 Ich lausche einem Gemurmel  
-„Je grüner, desto schmeckt es." &nbsp; „Je grüner, desto schmeckt es.“ &nbsp; „Je grüner .."  
+„Je grüner, desto schmeckt es" &nbsp; „Je grüner, desto schmeckt es“ &nbsp; „Je grüner .."  
 „Aber wir wollen bitte nicht alleine ..“ &nbsp;das waren wohl die Nudeln.  
 „Wir nehmen euch mit, ihr passt gut zu uns Würstchen.“  
-„Je grüner, desto schmeckt es.“ &nbsp; „Je grüner .."  
+„Je grüner, desto schmeckt es“ &nbsp; „Je grüner .."  
 Ja, ja, wenn die Zutaten sprechen könnten ..  
 
 *Eine Erklärung für dieses Gemurmel gibt es am Ende des Rezepts*
@@ -85,7 +85,7 @@ Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als
 
 ## Energiewerte - Geschätzte Nährwerte pro Portion
 ### Makronährstoffe
-*Annahmen pro Portion: 125 g Vollkornpenne trocken, 250 g Brokkoli, Geflügel-Grill-Würstchen ca. 125 g, 15 g Parmesan, 1 bis 1,5 EL Olivenöl, 1/4 TL Teriyaki-Sauce*
+*Annahmen pro Portion: ca. 60 g Vollkornpenne trocken, 250 g Brokkoli, Geflügel-Grill-Würstchen ca. 125 g, 15 g Parmesan, 1 bis 1,5 EL Olivenöl, 1/4 TL Teriyaki-Sauce*
 
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
@@ -132,7 +132,7 @@ Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als
 *Hinweis: Geschätzte Werte, keine Laboranalyse. Je nach Würstchen, Parmesanmenge und Ölmenge schwankend. Salz am Tisch nicht enthalten.*
 
 ### Mikronährstoffe (Vitamine & Mineralstoffe)
-*Annahmen pro Portion: 125 g Vollkornpenne trocken, 250 g Brokkoli, Geflügel-Grill-Würstchen ca. 125 g, 15 g Parmesan, 1 bis 1,5 EL Olivenöl, 1/4 TL Teriyaki-Sauce*
+*Annahmen pro Portion: ca. 60 g Vollkornpenne trocken, 250 g Brokkoli, Geflügel-Grill-Würstchen ca. 125 g, 15 g Parmesan, 1 bis 1,5 EL Olivenöl, 1/4 TL Teriyaki-Sauce*
 
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
@@ -206,7 +206,7 @@ Parmesan und Teriyaki geben Geschmack, sollten aber wegen Salz und Fett eher als
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin D</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">gering, unter 1 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">Kein Vitamin-D-Lieferant, nur als Hinweis</td>
+      <td style="padding: 8px; border: 1px solid #000;">Kein Vitamin-D-Lieferant</td>
     </tr>
   </tbody>
 </table>
