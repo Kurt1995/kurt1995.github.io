@@ -5,7 +5,7 @@
 ## Zutaten für 2 Portionen
 * **500 g Brokkoli** (1 Gefrierdose aufgetaut / s. Langfristvorbereitung)
 * **125 g Vollkornpenne** (Trockenmenge / s. Langfristvorbereitung)
-* **Geflügel-Grill-Würstchen** (ca. 250 g)
+* **Geflügelgrillwürstchen** (ca. 250 g)
 * **ca. 30 g Parmesan** (gerieben)
 * **2 EL Olivenöl**
 * **Teriyaki-Sauce** (1/2 Teelöffel für das Rezept, ca. 1/4 TL pro Portion)) 
