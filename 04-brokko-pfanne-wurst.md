@@ -228,8 +228,7 @@ Die Wiederholungen sagen: Dieser Geschmack liegt erkennbar im Vordergrund. Nicht
 Die Penne will nicht alleine – alleine schmeckt sie fade. Die Würstchen nehmen sie mit und wirken dabei fast wie eine Sauce.  
 Das ist die Aufforderung an den Esser: Iss die Penne nicht alleine, sondern nimm dir zu jeder Gabel ein Stückchen Wurst (oder Brokkoli) dazu.  
 Teriyaki und Parmesan mussten nichts sagen. Wer Teriyaki kennt, weiß, dass er Süße mitbringt. Wer Parmesan kennt, weiß, dass er Umami und Käse hinzufügt. Die beiden wirken einfach, ohne zu sprechen.*<br>
-.....
-*ja, ja, wenn die Zutaten sprechen könnten ….*
+&nbsp; ..... &nbsp; *ja, ja, wenn die Zutaten sprechen könnten*
 
 
 ---
