@@ -6,7 +6,7 @@
 
 **Optimale Vorbereitung durch Blanchieren und Einfrieren**
 
-* Den Brokkoli putzen und in Röschen zerteilen.
+* Den Brokkoli (ca. 500 g) putzen und in Röschen zerteilen.
 * Den Stiel schälen und in dünne Scheiben (Brokkoli-Chips) schneiden.
 * Ausreichend Wasser zum Sieden bringen. Kein Salz hinzufügen.
 * Den Brokkoli in das siedende Wasser schütten, untertauchen und gleich wieder entnehmen.
