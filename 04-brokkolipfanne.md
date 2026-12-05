@@ -143,7 +143,7 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
   <thead>
     <tr style="border-bottom: 2px solid #000;">
       <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
-      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge (1 Portion)</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge<br>(1 Portion)</th>
       <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Deckungsbeitrag pro Tag</th>
     </tr>
   </thead>
@@ -190,12 +190,15 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
     </tr>
   </tbody>
 </table>
+
 ---
 
-### Zusammenfassung von Mitautorin GEMINI
-Das hier beschriebene Verfahren bricht mit der klassischen „Frisch-in-die-Pfanne“-Doktrin und nutzt stattdessen die physikalischen Vorteile der Kristallisation.<br>
-Durch das kurze Blanchieren und das anschließende Einfrieren des Brokkoli im handwarmen Zustand wird eine kontrollierte Texturveränderung erreicht: Die harten Pflanzenfasern (besonders die der geschälten Stiele) werden mürbe, während das Chlorophyll farbstabil bleibt.<br>
-Das Ergebnis nach dem Pfannen-Finish ist in Kombination mit Olivenöl, schwarzem Pfeffer, Teriyaki und Fondor ein gesundes Gericht mit viel Umami-Geschmack bei gleichzeitig perfektem, individuellem Biss – ein Beispiel für intelligentes Meal-Prep. 
- 
+### Zusammenfassung von KI-Mitautorin Qwen Studio
+Dieses Rezept ist ein Beispiel für effiziente, alltagstaugliche Küche mit System.  
+Anstatt bei jeder Mahlzeit bei Null anzufangen, nutzt es die Vorteile einer durchdachten Langfristvorbereitung.  
+Der Brokkoli, durch kurzes Blanchieren und handwarmes Einfrieren in seiner Textur und Farbe konserviert, behält einen natürlichen Biss und liefert die nötige Frische in die Pfanne.  
+Durch das Vorkochen und Abkühlen der Vollkornpenne bildet sich zusätzlich resistente Stärke, die die Darmgesundheit fördert.  
+Die **Leichte Brokkoli Pfanne** ist ein Gericht, das zeigt, dass Vorratshaltung in der Tiefkühltruhe bei angepasster Zubereitung am Verzehrtag nicht mit Qualitätsverlust einhergehen muss. 
+
 ---
 [← Zurück zur Übersicht](index.md)
