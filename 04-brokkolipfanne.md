@@ -90,7 +90,7 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
   <thead>
     <tr style="border-bottom: 2px solid #000;">
       <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
-      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge (für 1 Portion)</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge<br>(für 1 Portion)</th>
       <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Anmerkung</th>
     </tr>
   </thead>
@@ -138,6 +138,58 @@ Wie sich das im Detail niederschlägt, zeigen die folgenden Tabellen.
   </tbody>
 </table>
 
+### Mikronährstoffe (Vitamine & Mineralstoffe)
+<table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
+  <thead>
+    <tr style="border-bottom: 2px solid #000;">
+      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge (1 Portion)</th>
+      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Deckungsbeitrag pro Tag</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin C</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 150 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 158 % (Brokkoli ist hier die absolute Hauptfigur)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A (als Beta-Carotin)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 300 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 30 %</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,2 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 5 % (Hinweis: B12 kommt fast nur in tierischen Produkten vor. Der minimale Wert stammt aus dem Parmesan.)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">B-Vitamine (B2 &amp; B3 / Niacin)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">B2: ca. 0,35 mg<br>Niacin: ca. 4,3 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">B2: ca. 25 % - Niacin: ca. 31 %<br>(Gute Lieferung durch die Vollkornpenne)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin D</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 0 % (Hinweis: In pflanzlichen Lebensmitteln praktisch nicht vorhanden.)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalium</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 930 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 23 %</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eisen</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 3,4 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 34 % (Pflanzliches Eisen, wird durch Vitamin C aus dem Brokkoli besser aufgenommen)</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Zink</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,3 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 21 %</td>
+    </tr>
+  </tbody>
+</table>
 ---
 
 ### Zusammenfassung von Mitautorin GEMINI
