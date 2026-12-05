@@ -46,7 +46,7 @@
  </tr>
 </table>
 
-6. **Servieren:** Am Tisch mit Salz abschmecken und mit dem geriebenen Parmesan bestreuen.
+6. **Servieren:** Am Tisch nach Geschmack mit Salz abschmecken und mit dem geriebenen Parmesan bestreuen.
 
 ![brokkolipfanne3.jpg](assets/04-brok-pfanne-05.jpg)
 
