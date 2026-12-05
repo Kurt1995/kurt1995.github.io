@@ -57,10 +57,10 @@
 
 ## Kurt's Praxis Check: So schmeckt es dann 
 Ich lausche einem Gemurmel  
-„Je grüner, desto schmeckt es." • „Je grüner, desto schmeckt es.“ • „Je grüner .."  
-„Aber wir wollen bitte nicht alleine ..“, das waren wohl die Nudeln.  
+„Je grüner, desto schmeckt es." &nbsp; „Je grüner, desto schmeckt es.“ &nbsp; „Je grüner .."  
+„Aber wir wollen bitte nicht alleine ..“ &nbsp;das waren wohl die Nudeln.  
 „Wir nehmen euch mit, ihr passt gut zu uns Würstchen.“  
-„Je grüner, desto schmeckt es.“ • „Je grüner .."  
+„Je grüner, desto schmeckt es.“ &nbsp; „Je grüner .."  
 Ja, ja, wenn die Zutaten sprechen könnten ..  
 *Eine Erklärung für dieses Gemurmel gibt es am Ende des Rezepts*
 
