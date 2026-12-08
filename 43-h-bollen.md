@@ -19,24 +19,27 @@
 - Die Schenkel gründlich abspülen, abtropfen lassen und in die Pfanne legen.
 - Großzügig mit Teriyaki-Sauce betropfeln.
 - Mit Deckel 2 – 2,5 Stunden bei ganz kleiner Flamme garen.
+- Gar ist der Schenkel, wenn die Haut unten am Fußgelenk einreißt und sich das Fleisch dort vom Knochen zurückzieht (s. Bild unten, Schenkel in der Trocken-Pfanne).
+  ![Garprobe](assets/43-h-bollen-05.jpg)
 - Zwei Mal wenden. Nach einer Stunde und kurz vor Garende.
 - Servieren und mit Salz ein wenig nachwürzen.
-
-<table>
-  <tr>
-    <td><img src="assets/43-h-bollen-07.jpg" alt="Röstaroma" width="712"></td>
-    <td align="center"> <i>Die Maillard-Reaktion funktioniert hier besonders gut, weil die vorab mit Teriyaki-Sauce gewürzte Haut in der trockenen, heißen Pfanne schnell bräunt.<br>
-Allerdings wird die Haut bei diesem Trocken-Pfannen-Finish nicht knusprig. Sie bekommt aber trotzdem einen intensiven Röstgeschmack. </i></td>
-  </tr>
-</table>
 
 ### Teil 2 - Trocken-Pfannen-Finish
 - Einen durchgegarten Schenkel mit der Hautseite in eine kalte, trockene Pfanne legen. 
 - Die Pfanne auf großer Flamme hochheizen. 
 - Ca. 3 Minuten scharf braten. Dabei regelmäßig ein wenig rollen (sonst bleibt das Rösten auf einen zu kleinen Bereich beschränkt) und kontrollieren, dass der Schenkel nicht verbrennt. 
-Kommentar zum „Trocken-Pfannen-Finish“: Fleisch in eine kalte, trockene Pfanne zu legen, klingt erst einmal falsch - Hier funktioniert es, weil der Schenkel schon gar ist und die Haut ihr eigenes Fett mitbringt - Weil die Pfanne nicht schon heiß ist, tritt das Fett nach und nach aus und die Teriyaki-Reste auf der Haut verbrennen nicht sofort
 
-![Anrichten](assets/43-h-bollen-09.jpg)
+Kommentar zum „Trocken-Pfannen-Finish“: Fleisch in eine kalte, trockene Pfanne zu legen, klingt erst einmal falsch - Hier funktioniert es, weil der Schenkel schon gar ist und die Haut ihr eigenes Fett mitbringt - Weil die Pfanne nicht schon heiß ist, tritt das Fett nach und nach aus und die Teriyaki-Reste auf der Haut verbrennen nicht sofort.
+
+<table>
+  <tr>
+    <td><img src="assets/43-h-bollen-07.jpg" alt="Röstaroma" width="712"></td>
+    <td align="center"> <i>Die <b>Maillard-Reaktion</b><br>funktioniert hier besonders gut,<br>weil die vorab mit Teriyaki-Sauce gewürzte Haut<br>in der trockenen, heißen Pfanne schnell bräunt.<br><br>
+Allerdings wird die Haut bei diesem<br>Trocken-Pfannen-Finish nicht knusprig.<br>Sie bekommt aber trotzdem einen intensiven Röstgeschmack.</i></td>
+  </tr>
+</table>
+
+![Anrichten](assets/43-h-bollen-08.jpg)
 
 Sollten drei Schenkel zu viel sein, kann man:
 
