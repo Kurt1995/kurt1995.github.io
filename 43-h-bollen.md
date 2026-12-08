@@ -19,8 +19,8 @@
 - Die Schenkel gründlich abspülen, abtropfen lassen und in die Pfanne legen.
 - Großzügig mit Teriyaki-Sauce betropfeln.
 - Mit Deckel 2 – 2,5 Stunden bei ganz kleiner Flamme garen.
-- Gar ist der Schenkel, wenn die Haut unten am Fußgelenk einreißt und sich das Fleisch dort vom Knochen zurückzieht (s. Bild unten, Schenkel in der Trocken-Pfanne).
-  ![Garprobe](assets/43-h-bollen-05.jpg)
+- Gar ist der Schenkel, wenn die Haut unten am Fußgelenk einreißt und sich das Fleisch dort vom Knochen zurückzieht.
+  ![Garprobe](assets/43-h-bollen-05.png)
 - Zwei Mal wenden. Nach einer Stunde und kurz vor Garende.
 - Servieren und mit Salz ein wenig nachwürzen.
 
