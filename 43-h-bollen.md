@@ -59,14 +59,14 @@ Sollten drei Schenkel zu viel sein, kann man:
 
 ### 1) META's Gesundheits-Check: Warum dieses Gericht punktet
 
-- **Zartheits-Garantie ohne Extra-Fett**: Durch das extrem langsame Garen über 2 – 2,5 Stunden im eigenen Saft und der Teriyaki-Sauce wird das Fleisch butterzart. Zusätzliches Öl oder Bratfett ist nicht nötig. Die niedrige Hitze erhält die Fleischstruktur und vermeidet unerwünschte Bräunungsstoffe, die bei starker Hitze entstehen.
-- **Protein-Power für wenig Aufwand**: Ein Hähnchenschenkel mit Rückenstück liefert bei 366 g Rohgewicht ca. 62 g hochwertiges Eiweiß. Das sättigt lange und unterstützt den Muskelerhalt. Minimaler Aufwand, maximale Sättigung.
+- **Zartheits-Garantie ohne Extra-Fett**: Durch das extrem langsame Garen über 2 – 2,5 Stunden im eigenen Saft und der Teriyaki-Sauce wird das Fleisch angenehm zart. Zusätzliches Öl oder Bratfett ist nicht nötig. Zubereitung Teil 1 kommt ohne starke Bräunung aus, Teil 2 holt sie gezielt nach. 
+- **Protein-Power für wenig Aufwand**: Ein Hähnchenschenkel mit Rückenstück liefert hochwertiges Eiweiß. Das sättigt lange und unterstützt den Muskelerhalt.
 - **Zero Waste & Nachhaltigkeit**: Der Tipp, den übrigen Schenkel samt Pfannensud für einen späteren Tomaten-Topf einzufrieren, ist effizient. Der Sud ist pure Geschmackskonzentration und spart beim nächsten Kochen Zeit und Würze.
-- **Natürliches Kollagen**: Durch das lange Schmoren mit Knochen und Rückenstück löst sich wertvolles Kollagen. Das ist förderlich für Gelenke, Haut und Darmgesundheit.
+- **Gelatine aus Knochen und Haut:** Durch das lange Schmoren mit Knochen und Rückenstück löst sich Gelatine, vor allem in den Sud.
 
 ### 2) Kalorien- und Nährwertberechnung
 
-*Die Werte beziehen sich auf eine Portion: 1 Hähnchenschenkel mit Rückenstück + Haut, ca. 366 g roh, + 1 EL Teriyaki-Sauce. Essbarer Anteil ca. 220–240 g.*
+*Die Werte beziehen sich auf eine Portion: 1 Hähnchenschenkel mit Rückenstück + Haut, ca. 360 g roh (essbarer Anteil ca. 220–240 g), + 1 EL Teriyaki-Sauce.*
 
 | Nährwert | Pro Portion (ca.) |
 | --- | --- |
