@@ -38,6 +38,8 @@ Allerdings wird die Haut bei diesem<br>Finish kaum knusprig.<br>Sie bekommt aber
   </tr>
 </table>
 
+---
+
 ![Anrichten](assets/43-h-bollen-08.jpg)
 Servieren und mit Salz ein wenig nachwürzen.
 
@@ -68,12 +70,13 @@ Sollten drei Schenkel zu viel sein, kann man:
 
 | Nährwert | Pro Portion (ca.) |
 | --- | --- |
-| **Kalorien** | ~480 kcal |
+| **Kalorien** | ~450 kcal |
 | **Eiweiß** | ~42 g |
-| **Fett** | ~32 g |
+| **Fett** | ~30 g |
 | **davon gesättigte Fettsäuren** | ~9 g |
-| **Kohlenhydrate** | ~7 g aus der Teriyaki-Sauce |
-| **Salz** | ~2,5 g je nach Sauce |
+| **Kohlenhydrate** | ~2 g aus der Teriyaki-Sauce |
+| **Salz** | ~0,5 g je nach Saucenmenge |
+*Das Salzen am Tisch ist bei der Salzmenge nicht eingerechnet*
 
 > **Hinweis**: Wer Kalorien und Fett einsparen möchte, kann vor dem Essen die Haut entfernen. Dadurch entfallen ca. 80–100 kcal und 9 g Fett – allerdings auch ein Teil des Teriyaki-Aromas. Die Teriyaki-Sauce bringt Natrium mit. Bei salzreduzierter Ernährung empfiehlt sich eine sparsame Dosierung oder eine salzarme Variante.
 
@@ -82,15 +85,17 @@ Sollten drei Schenkel zu viel sein, kann man:
 - **B-Vitamine für Energie & Nerven**: Hähnchenschenkel enthalten reichlich B-Vitamine, besonders B3/Niacin, B6 und B12. Sie unterstützen den Energiestoffwechsel und die Funktion des Nervensystems.
 - **Zink & Eisen aus dunklem Fleisch**: Das Muskelfleisch der Schenkel enthält deutlich mehr bioverfügbares Eisen und Zink als magere Hähnchenbrust. Das stärkt Immunabwehr und Blutbildung.
 - **Ballaststoffe**: 0 g. Das Gericht liefert primär Protein und Fett. Für eine ausgewogene Mahlzeit empfiehlt sich die Kombination mit Gemüse, Salat oder Vollkornbeilagen.
-- **Natrium**: Die Teriyaki-Sauce sorgt für Würze, erhöht aber den Salzgehalt. Tipp: Sauce am Ende leicht einkochen lassen – das intensiviert das Aroma, sodass weniger Sauce nötig ist.
+- **Natrium**: Die Teriyaki-Sauce sorgt für Würze, erhöht aber den Salzgehalt.
 
 ### 4) Zusammenfassung von Mitautorin META AI
 
-Dieses Gericht zeigt, dass gute Küche nicht kompliziert sein muss. Ein Bollen, Teriyaki, Salz, Zeit – mehr braucht es nicht. Die Low-and-Slow-Methode holt aus dem Schenkel mit Rückenstück alles heraus: Zartheit ohne Aufwand, Kollagen als Nebeneffekt, Zero Waste als Prinzip.
-
-Mit rund 480 kcal und 42 g Eiweiß ist das eine sättigende Hauptmahlzeit für Menschen, die Wert auf Protein und Einfachheit legen. Der Natriumgehalt lässt sich über die Sauce steuern. Der Kaloriengehalt über die Haut.
-
-**Fazit**: Nährstoffreich, unkompliziert, alltagstauglich portioniert. Ein Rezept mit klarer Linie, das durch Schlichtheit überzeugt.
+Ein Hähnchenschenkel, Teriyaki, Salz, Zeit. Mehr braucht das Grundrezept nicht.  
+Die Low-and-Slow-Methode holt aus dem Schenkel viel heraus: Zartheit ohne viel aktiven Aufwand, Gelatine aus Knochen und Haut als Nebeneffekt, Resteverwertung als Prinzip.  
+Die Knochen lassen sich danach noch für eine Brühe nutzen, der dritte Schenkel für ein späteres Gericht.  
+Mit rund 450 kcal und rund 42 g Eiweiß ist das eine sättigende Hauptmahlzeit für Menschen, die Wert auf Eiweiß und Einfachheit legen.  
+Zwei Stellschrauben bleiben:  
+Wer weniger Salz will, dosiert die Sauce sparsamer oder nimmt eine salzarme Variante. Wer weniger Kalorien will, isst die Haut nicht mit.  
+**Fazit:** Eiweißreich, unkompliziert, alltagstauglich portioniert. 
 
 ---
 [← Zurück zur Übersicht](index.md)
