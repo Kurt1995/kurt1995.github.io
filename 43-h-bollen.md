@@ -34,7 +34,7 @@ Kommentar zum „Trocken-Pfannen-Finish“: Fleisch in eine kalte, trockene Pfan
   <tr>
     <td><img src="assets/43-h-bollen-07.jpg" alt="Röstaroma" width="712"></td>
     <td align="center"> <i>Die <b>Maillard-Reaktion</b><br>funktioniert hier besonders gut,<br>weil die vorab mit Teriyaki-Sauce gewürzte Haut<br>in der trockenen, heißen Pfanne schnell bräunt.<br><br>
-Allerdings wird die Haut bei diesem<br>Trocken-Pfannen-Finish nicht knusprig.<br>Sie bekommt aber trotzdem einen intensiven Röstgeschmack.</i></td>
+Allerdings wird die Haut bei diesem<br>Finish kaum knusprig.<br>Sie bekommt aber trotzdem einen intensiven Röstgeschmack.</i></td>
   </tr>
 </table>
 
