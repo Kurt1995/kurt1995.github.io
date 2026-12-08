@@ -12,20 +12,19 @@
 |-----------|-----------|-----------|-----------|
 | ![Schritt 1](assets/43-h-bollen-02.jpg) | ![Schritt 2](assets/43-h-bollen-03.jpg) | ![Schritt 3](assets/43-h-bollen-04.jpg) | ![Schritt 4](assets/43-h-bollen-06.jpg) |
 
+---
 
 ## Zubereitung:
 ### Teil 1 - Low and Slow
 - Die Schenkel am Vorabend in den Kühlschrank stellen, um sie schonend aufzutauen (Schritt entfällt bei frisch gekauften Schenkeln).
 - Die Schenkel gründlich abspülen, abtropfen lassen und in die Pfanne legen.
-- Großzügig mit Teriyaki-Sauce betropfeln.
+- Mit der Teriyaki-Sauce beträufeln.
 - Mit Deckel 2 – 2,5 Stunden bei ganz kleiner Flamme garen.
-- Gar ist der Schenkel, wenn die Haut unten am Fußgelenk einreißt und sich das Fleisch dort vom Knochen zurückzieht.
-  ![Garprobe](assets/43-h-bollen-05.png)
+- Gar ist der Schenkel, wenn die Haut unten am Fußgelenk einreißt und sich das Fleisch dort vom Knochen zurückzieht.  ![Garprobe](assets/43-h-bollen-05.jpg)
 - Zwei Mal wenden. Nach einer Stunde und kurz vor Garende.
-- Servieren und mit Salz ein wenig nachwürzen.
 
 ### Teil 2 - Trocken-Pfannen-Finish
-- Einen durchgegarten Schenkel mit der Hautseite in eine kalte, trockene Pfanne legen. 
+- Einen durchgegarten Schenkel mit der Hautseite in eine **kalte, trockene** Pfanne legen. 
 - Die Pfanne auf großer Flamme hochheizen. 
 - Ca. 3 Minuten scharf braten. Dabei regelmäßig ein wenig rollen (sonst bleibt das Rösten auf einen zu kleinen Bereich beschränkt) und kontrollieren, dass der Schenkel nicht verbrennt. 
 
@@ -40,6 +39,9 @@ Allerdings wird die Haut bei diesem<br>Trocken-Pfannen-Finish nicht knusprig.<br
 </table>
 
 ![Anrichten](assets/43-h-bollen-08.jpg)
+Servieren und mit Salz ein wenig nachwürzen.
+
+---
 
 Sollten drei Schenkel zu viel sein, kann man:
 
