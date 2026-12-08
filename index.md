@@ -131,7 +131,7 @@
     <td style="padding:6px 8px;"><a href="23-vbrot-ei-tomate.html">Schmortomaten mit Ei auf Vollkornbrot</a></td>
   </tr>
   <tr>
-    <td style="padding:6px 8px;"><a href="43-h-bollen.html">Hähnchenschenkel mit Rückenstück</a></td>
+    <td style="padding:6px 8px;"><a href="43-h-bollen.html">Hähnchenschenkel „Low and Slow“</a></td>
     <td style="padding:6px 8px;">&nbsp;</td>
   </tr>
   <tr>
