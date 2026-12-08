@@ -59,7 +59,7 @@ Sollten drei Schenkel zu viel sein, kann man:
 
 ### 1) META's Gesundheits-Check: Warum dieses Gericht punktet
 
-- **Zartheits-Garantie ohne Extra-Fett**: Durch das extrem langsame Garen über 2–2,5 Stunden im eigenen Saft und der Teriyaki-Sauce wird das Fleisch butterzart. Zusätzliches Öl oder Bratfett ist nicht nötig. Die niedrige Hitze erhält die Fleischstruktur und vermeidet unerwünschte Bräunungsstoffe, die bei starker Hitze entstehen.
+- **Zartheits-Garantie ohne Extra-Fett**: Durch das extrem langsame Garen über 2 – 2,5 Stunden im eigenen Saft und der Teriyaki-Sauce wird das Fleisch butterzart. Zusätzliches Öl oder Bratfett ist nicht nötig. Die niedrige Hitze erhält die Fleischstruktur und vermeidet unerwünschte Bräunungsstoffe, die bei starker Hitze entstehen.
 - **Protein-Power für wenig Aufwand**: Ein Hähnchenschenkel mit Rückenstück liefert bei 366 g Rohgewicht ca. 62 g hochwertiges Eiweiß. Das sättigt lange und unterstützt den Muskelerhalt. Minimaler Aufwand, maximale Sättigung.
 - **Zero Waste & Nachhaltigkeit**: Der Tipp, den übrigen Schenkel samt Pfannensud für einen späteren Tomaten-Topf einzufrieren, ist effizient. Der Sud ist pure Geschmackskonzentration und spart beim nächsten Kochen Zeit und Würze.
 - **Natürliches Kollagen**: Durch das lange Schmoren mit Knochen und Rückenstück löst sich wertvolles Kollagen. Das ist förderlich für Gelenke, Haut und Darmgesundheit.
