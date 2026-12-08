@@ -1,26 +1,35 @@
-# Kurt hat gekocht &nbsp; - &nbsp; Hähnchen Bollen mit Rückenstück
+<h1 align="center">Kurt hat gekocht<br>Hähnchenschenkel „Low and Slow“</h1>
 
 ![Zutaten und Equipment](assets/43-h-bollen-01.jpg)
 
-### Zutaten:
+## Zutaten für 2 Portionen:
 
-- Packung mit 3 Hähnchenschenkeln
-- Teriyaki Sauce  
-- Gewürze: Salz
+- **Hähnchenschenkel:** (Packung mit 3 Stück tiefgefroren)
+- **Teriyaki Sauce:** (ca. 2 Esslöffel)
+- **Gewürze:** Salz (erst am Tisch)
 
 | Schritt 1 | Schritt 2 | Schritt 3 | Schritt 4 |
 |-----------|-----------|-----------|-----------|
 | ![Schritt 1](assets/43-h-bollen-02.jpg) | ![Schritt 2](assets/43-h-bollen-03.jpg) | ![Schritt 3](assets/43-h-bollen-04.jpg) | ![Schritt 4](assets/43-h-bollen-06.jpg) |
 
 
-### Zubereitung:
-
+## Zubereitung:
+### Teil 1 - Low and Slow
 - Die Schenkel am Vorabend in den Kühlschrank stellen, um sie schonend aufzutauen (Schritt entfällt bei frisch gekauften Schenkeln).
-- Die Schenkel gründlich abspülen und in die Pfanne legen.
-- Großzügig mit Teriyaki-Sauce besprenkeln.
-- Mit Deckel 2–2,5 Stunden bei ganz kleiner Flamme garen.
-- Zwei Mal wenden.
+- Die Schenkel gründlich abspülen, abtropfen lassen und in die Pfanne legen.
+- Großzügig mit Teriyaki-Sauce betropfeln.
+- Mit Deckel 2 – 2,5 Stunden bei ganz kleiner Flamme garen.
+- Zwei Mal wenden. Nach einer Stunde und kurz vor Garende.
 - Servieren und mit Salz ein wenig nachwürzen.
+
+
+
+### Teil 2 - Trocken-Pfannen-Finish
+- Einen durchgegarten Schenkel mit der Hautseite in eine kalte, trockene Pfanne legen. 
+- Die Pfanne auf großer Flamme hochheizen. 
+- Ca. 3 Minuten scharf braten. Dabei regelmäßig ein wenig rollen (sonst bleibt das Rösten auf einen zu kleinen Bereich beschränkt) und kontrollieren, dass der Schenkel nicht verbrennt. 
+Kommentar: Fleisch in eine trockene Pfanne zu legen, klingt erst einmal falsch.  
+Hier funktioniert es, weil der Schenkel schon gar ist und die Haut ihr eigenes Fett mitbringt. Die trockene Pfanne sorgt für direkten Kontakt und damit für Röstaromen. 
 
 ![Anrichten](assets/43-h-bollen-09.jpg)
 
