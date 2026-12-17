@@ -115,7 +115,7 @@
 
 <table>
   <tr>
-    <td><img src="assets/04-rosen-hack-reis-10.jpg" alt="so soll es aussehen" width="550"></td>
+    <td><img src="assets/04-rosen-pilz-hack-reis-10.jpg" alt="so soll es aussehen" width="550"></td>
     <td align="center"><i>und so sollte es dann aussehen<br><br>das Gemüse hat noch einen guten Biss<br><br>der Reis ist nicht verklebt<br><br>die Fleischstücke sind saftig<br><br>am Pfannenboden hat sich ein wenig Sauce<br>aus Gemüsesaft und dem Fleischsud<br>gesammelt</i></td>
   </tr>
 </table>
@@ -123,7 +123,7 @@
 #### Servieren und mit ein wenig Parmesan bestreuen. 
 *Ein zusätzliches Nachwürzen mit Salz sollte nicht erforderlich sein.*
 
-![Rosenkohl Pfanne](assets/04-rosen-hack-reis-12.jpg)
+![Rosenkohl Pfanne](assets/04-rosen-pilz-hack-reis-12.jpg)
 
 ---
 
@@ -265,7 +265,7 @@ Bissen für Bissen – lecker geht es weiter.
     <td align="center">Blitzschnelle Zubereitung</td>
   </tr>
   <tr>
-    <td><img src="assets/04-rosen-hack-reis-13.jpg" alt="ein Süppchen" width="450"></td>
+    <td><img src="assets/04-rosen-pilz-hack-reis-13.jpg" alt="ein Süppchen" width="450"></td>
     <td align="center"><i>Sollte von der Rosenkohl-Pfanne<br>etwas übrig bleiben,<br>lässt sich daraus mit minimalem Aufwand<br>eine leichte Abendvariante zaubern.<br><br>Den Rest in eine Suppenschale 
 geben<br>und bedeckt im Kühlschrank aufbewahren.<br><br>Am Abend kurz in der Mikro vorwärmen,<br>mit heißer Brühe aufgießen und genießen.</i></td>
   </tr>
