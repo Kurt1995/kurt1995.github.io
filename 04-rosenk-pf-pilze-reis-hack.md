@@ -1,22 +1,23 @@
 <h1 align="center">Kurt hat gekocht<br>Rosenkohl-Pfanne mit Pilzen, Reis und Hackfleisch</h1>
 
-![Zutaten für Rosenkohl Pfanne](assets/04-rosen-hack-reis-01.jpg)
+![Zutaten für Rosenkohl Pfanne](assets/04-rosen-pilz-hack-reis-01.jpg)
 
 ## Zutaten für 2 Portionen
 
-- Rosenkohl (ca. 800 g) 
-- 1 mittelgroße Tomate 
+- Rosenkohl (ca. 800 g)
+- Champignons weiß oder braun (ca. 300 g)
+- 1 Tomate 
 - Ca. 170 g Hackfleisch (halb und halb) 
-- 60 g Naturreis (anderer Reis geht auch) als Sättigungs- und Geschmackbeilage 
+- 60 g Naturreis (anderer Reis geht auch)
 - 300 ml Wasser und ein Brühwürfel (für den Reis) 
-- 2 Esslöffel Zucker (für das Blanchier Wasser) 
+- 2 gehäufte Esslöffel Zucker (für das Blanchier Wasser) 
 - 2 Esslöffel Olivenöl  
 - Gewürze: Schwarzer Pfeffer, Paprika rosenscharf, Salz  
-- Ca. 20 g Parmesan  
+- Ca. 30 g Parmesan  
 
 ## Zubereitung
 
-### Der Reis
+### Der Reis kochen (Quellmethode)
 
 <table>
   <tr>
@@ -66,21 +67,49 @@
 
 ### Das Pfannenfinish 
  
-- Das Öl in der Pfanne erhitzen. 
-- Die Rosenkohl-Röschen halbieren und in die Pfanne geben. Mit Pfeffer würzen. 
-- Das Hackfleisch würzen (Salz, Pfeffer, Paprikapulver, ..) und in Flocken darüber verteilen. 
-- Bei großer Hitze kurz anbraten. Alles vermengen und bei mittlerer Hitze ca. 5 min (dann ist der Rosenkohl noch bissfest und das Hack ist gar) weiter brutzeln. Öfter wenden.
-- Nicht viel länger schmoren, sonst wird das Hackfleisch trocken.
-- Ein Deckel beschleunigt den Garprozess, verhindert jedoch Röstaromen. 
-- Die Tomate klein würfeln. 
-- Kurz vor Ende der Pfannenzeit die Tomatenstückchen unterheben und kurz mitgaren lassen. 
-- Sollte die Pfanne zwischendurch zu trocken werden, etwas Wasser zugeben. 
+- Das Öl in der Pfanne verteilen und die Pilze hinzugeben. Auf großer Flamme ca. 5 Minuten braten, bei großen Pilzstücken auch länger. Sammelt sich Flüssigkeit am Pfannenboden, die Hitze steigern. Häufig wenden. 
+- Die Röschen ganz oder halbiert  (je nach ihrer Größe) und das gewürzte (Salz, Pfeffer, Paprikapulver, ..) Hack in Flocken obenauf verteilen. Nicht sofort mischen. 
+- Ca. 1 min bei weiterhin viel Hitze weiter braten, bis das Hack von unten etwas angegart ist. Erst dann vorsichtig untermischen - das Hack sollte dabei nicht zu klein zerbröckeln. 
+- Ca. 5 - 7 min weitergaren. Wieder öfter vorsichtig wenden, bis das Hackfleisch erkennbar durchgegart ist. 
+- Die gewürfelte Tomate unterheben und noch kurz mitgaren. 
+- Die Pfanne vom Herd nehmen und servieren. 
 
 <table>
   <tr>
-    <td><img src="assets/04-rosen-hack-reis-05.jpg" alt="Schritt 1"></td>
-    <td><img src="assets/04-rosen-hack-reis-06.jpg" alt="Schritt 2"></td>
-    <td><img src="assets/04-rosen-hack-reis-09.jpg" alt="Schritt 3"></td>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-02.jpg" alt="Pilze zuerst" width="100%"><br>
+      Pilze zuerst
+    </td>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-03.jpg" alt="Öfter wenden" width="100%"><br>
+      Öfter wenden
+    </td>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-04.jpg" alt="Kräftig anbraten" width="100%"><br>
+      Kräftig anbraten
+    </td>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-05.jpg" alt="Rosenkohl dazu" width="100%"><br>
+      Rosenkohl dazu
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-06.jpg" alt="Hackfleisch dazu" width="100%"><br>
+      Hackfleisch dazu
+    </td>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-07.jpg" alt="Vorsichtig vermengen" width="100%"><br>
+      Vorsichtig vermengen
+    </td>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-08.jpg" alt="Tomate dazu" width="100%"><br>
+      Tomate dazu
+    </td>
+    <td align="center">
+      <img src="assets/04-rosen-pilz-hack-reis-09.jpg" alt="Reis dazu" width="100%"><br>
+      Reis dazu
+    </td>
   </tr>
 </table>
 
