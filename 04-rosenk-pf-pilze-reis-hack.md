@@ -121,9 +121,8 @@
 </table>
 
 #### Servieren und mit ein wenig Parmesan bestreuen. 
-*Ein zusätzliches Nachwürzen mit Salz sollte nicht erforderlich sein.*
-
 ![Rosenkohl Pfanne](assets/04-rosen-pilz-hack-reis-12.jpg)
+*Ein zusätzliches Nachwürzen mit Salz sollte nicht erforderlich sein.*
 
 ---
 
