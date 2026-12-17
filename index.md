@@ -68,9 +68,13 @@
     <td style="padding:6px 8px;"><a href="04-rosenk-pfanne-hack-reis.html">Rosenkohl-Pfanne mit Hack und Reis</a></td>
     <td style="padding:6px 8px;"><a href="14-china-pasta-bowl-wurst.html">Chinakohl-Spaghetti-Bowl mit Wurst und Brühe</a></td>
   </tr>
+   <tr>
+    <td style="padding:6px 8px;"><a href="04-rosenk-pf-pilze-reis-hack.html">Rosenkohl-Pfanne mit Pilzen, Reis und Hackfleisch</a></td>
+    <td style="padding:6px 8px;"><a href="14-zucch-hack-bowl.html">Zucchini-Hack-Bowl mit Brühe</a></td>
+  </tr>
   <tr>
     <td style="padding:6px 8px;"><a href="46-spaghetti-f-bolo.html">Spaghetti mit fruchtiger Wildkräuter Bolo</a></td>
-    <td style="padding:6px 8px;"><a href="14-zucch-hack-bowl.html">Zucchini-Hack-Bowl mit Brühe</a></td>
+    <td style="padding:6px 8px;">&nbsp;</td>    
   </tr>
   <tr>
     <td style="padding:6px 8px;"><a href="25-spargel-aldente.html">Spargel al dente</a></td>
