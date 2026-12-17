@@ -128,23 +128,22 @@
 
 ## META‘s Gesundheits-Check: Warum dieses Gericht punktet 
 **Dieses Gericht punktet durch seine Zusammensetzung**  
-**Rosenkohl** als Hauptzutat liefert Ballaststoffe, sekundäre Pflanzenstoffe und Vitamine und sorgt für ein hohes Gemüsevolumen bei überschaubarer Energiedichte.   
-**Die kleine Portion Reis** in Brühe ergänzt das Gericht als Sättigungsbeilage und hält die Kohlenhydratmenge bewusst niedrig.   
-**Hackfleisch** in kleiner Menge steuert Eiweiß und Eisen bei und unterstützt die Sättigung, ohne das Gemüse zu verdrängen.   
-**Olivenöl** liefert vorwiegend einfach ungesättigte Fettsäuren und hilft dem Körper, fettlösliche Vitamine aus dem Gemüse aufzunehmen.   
-**Tomate und Parmesan** kommen in kleiner Menge dazu und ergänzen Vitamine, Mineralstoffe und Eiweiß.   
-**Das Servieren** auf dem Stövchen hält das Gericht warm und unterstützt ein langsames, entspanntes Essen.   
-Eine ausgewogene Mahlzeit mit viel Gemüse, moderater Beilage und kleiner Eiweißportion. 
+Rosenkohl bildet die Basis und liefert viel Gemüsevolumen, Ballaststoffe, Vitamine und sekundäre Pflanzenstoffe bei überschaubarer Energiedichte.  
+Champignons ergänzen B-Vitamine, Kalium und Selen, bringen durch das scharfe Anbraten Röstgeschmack und Umami mit und bleiben dabei kalorienarm.  
+Eine kleine Portion Reis in Brühe sättigt, ohne die Kohlenhydratmenge stark zu erhöhen.  
+Das Hackfleisch liefert Eiweiß und Eisen, ohne das Gemüse zu verdrängen.  
+Olivenöl steuert vorwiegend einfach ungesättigte Fettsäuren bei und unterstützt die Aufnahme fettlöslicher Vitamine.  
+Tomate und Parmesan runden das Gericht mit Vitaminen, Mineralstoffen und zusätzlichem Eiweiß ab.  
+Viel Gemüse, moderate Beilage, kleine Eiweißportion: eine ausgewogene und sättigende Mahlzeit. 
 
 ---
 
 ## Kurt's Praxis Check: So schmeckt es dann 
-Das Auge isst mit.  
-Ich starte mit einem dieser lecker grünen Röschen. Viel Biss (vielleicht beim nächsten Mal etwas länger blanchieren), gar nicht bitter, sondern angenehm kohlig/gemüsig.   
-Ich nehme ein weiteres Röschen und etwas Reis dazu.  
-Hui, das zündet. Der Kohl wird vom starken Umami im Reis wie auf einer Welle getragen.   
-Eine Fleischflocke dazu, gut gewürzt, die behauptet sich.   
-Bissen für Bissen – lecker geht es weiter. 
+Da haben sich drei gefunden und wohnen einträchtig nebeneinander.  
+Rosenkohl, Champignons und das Hackfleisch, jeder kann sich behaupten und seine Individualität einbringen.  
+Der Reis liefert den Boden, der Parmesan die Decke und die Tomate ein wenig Schmuck.  
+Löffel für Löffel Abwechslung auf der Zunge.  
+Das koche ich nicht zum letzten Mal. 
 
 ---
 
