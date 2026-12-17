@@ -126,6 +126,15 @@
 
 ---
 
+## Kurt's Praxis Check: So schmeckt es dann 
+Da haben sich drei gefunden und wohnen einträchtig nebeneinander.  
+Rosenkohl, Champignons und das Hackfleisch, jeder kann sich behaupten und seine Individualität einbringen.  
+Der Reis liefert den Boden, der Parmesan die Decke und die Tomate ein wenig Schmuck.  
+Löffel für Löffel Abwechslung auf der Zunge.  
+Das koche ich nicht zum letzten Mal. 
+
+---
+
 ## META‘s Gesundheits-Check: Warum dieses Gericht punktet 
 **Dieses Gericht punktet durch seine Zusammensetzung**  
 Rosenkohl bildet die Basis und liefert viel Gemüsevolumen, Ballaststoffe, Vitamine und sekundäre Pflanzenstoffe bei überschaubarer Energiedichte.  
@@ -135,15 +144,6 @@ Das Hackfleisch liefert Eiweiß und Eisen, ohne das Gemüse zu verdrängen.
 Olivenöl steuert vorwiegend einfach ungesättigte Fettsäuren bei und unterstützt die Aufnahme fettlöslicher Vitamine.  
 Tomate und Parmesan runden das Gericht mit Vitaminen, Mineralstoffen und zusätzlichem Eiweiß ab.  
 Viel Gemüse, moderate Beilage, kleine Eiweißportion: eine ausgewogene und sättigende Mahlzeit. 
-
----
-
-## Kurt's Praxis Check: So schmeckt es dann 
-Da haben sich drei gefunden und wohnen einträchtig nebeneinander.  
-Rosenkohl, Champignons und das Hackfleisch, jeder kann sich behaupten und seine Individualität einbringen.  
-Der Reis liefert den Boden, der Parmesan die Decke und die Tomate ein wenig Schmuck.  
-Löffel für Löffel Abwechslung auf der Zunge.  
-Das koche ich nicht zum letzten Mal. 
 
 ---
 
