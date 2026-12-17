@@ -160,27 +160,27 @@ Das koche ich nicht zum letzten Mal.
   <tbody>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalorien</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 580 kcal</td>
-      <td style="padding: 8px; border: 1px solid #000;">Besonders aus Hack und Reis, dazu aus Rosenkohl und Olivenöl</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 640 kcal</td>
+      <td style="padding: 8px; border: 1px solid #000;">Besonders aus Hack und Reis, dazu aus Rosenkohl, Olivenöl und Champignons</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eiweiß</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 35 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Hackfleisch und Parmesan</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 37 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Hackfleisch und Parmesan, dazu aus Rosenkohl und Champignons</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kohlenhydrate</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 60 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Reis, kleiner Teil aus Rosenkohl und Tomate</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 59 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Reis, kleiner Teil aus Rosenkohl, Champignons und Tomate</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">davon Zucker</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 10 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Nur der im Gericht verbleibende Anteil. Zucker aus dem Blanchierwasser wird größtenteils abgegossen</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 12 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Natürlicher Zucker aus Gemüse. Zucker aus dem Blanchierwasser wird größtenteils abgegossen</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Fett (gesamt)</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 26 g</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 30 g</td>
       <td style="padding: 8px; border: 1px solid #000;">Aus dem Hack (bei 18 g Fett pro 100 g), plus Olivenöl und Parmesan</td>
     </tr>
     <tr>
@@ -190,8 +190,8 @@ Das koche ich nicht zum letzten Mal.
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Ballaststoffe</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 16 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Rosenkohl und Reis</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 15 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Hauptsächlich aus Rosenkohl und Reis, dazu aus Champignons</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Salz</td>
@@ -200,6 +200,8 @@ Das koche ich nicht zum letzten Mal.
     </tr>
   </tbody>
 </table>
+
+***Hinweis:** Alle Werte sind Schätzungen. Grundlage sind die neuen Zutatenmengen für 2 Portionen: ca. 800 g Rosenkohl (ungeputzt), ca. 300 g Champignons (braun oder weiß), 1 Tomate, ca. 170 g Hackfleisch (halb und halb), 60 g Naturreis, 300 ml Wasser + 1 Brühwürfel, 2 EL Zucker (Blanchierwasser), 2 EL Olivenöl, Gewürze, ca. 30 g Parmesan.*
 
 <h3 style="font-family: sans-serif; font-size: 18px; font-weight: bold; margin-bottom: 15px;">Mikronährstoffe (Vitamine &amp; Mineralstoffe)</h3>
 
@@ -215,45 +217,57 @@ Das koche ich nicht zum letzten Mal.
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin C</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 150 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 135 %, sehr hoch durch 400 g Rosenkohl pro Portion, trotz Verlust beim Blanchieren</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 135 %, sehr hoch durch 400 g Rosenkohl pro Portion, trotz Verlust beim Blanchieren. Champignons tragen kaum Vitamin C bei</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A (als Beta-Carotin)</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 160 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 20 %, hauptsächlich aus Rosenkohl und Tomate</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 20 %, hauptsächlich aus Rosenkohl und Tomate. Champignons enthalten kein Beta-Carotin</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1,9 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 48 %, hauptsächlich aus Hackfleisch und Parmesan</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,0 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 50 %, hauptsächlich aus Hackfleisch und Parmesan</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">B-Vitamine (B2 &amp; B3 / Niacin)</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">B2 ca. 0,6 mg, Niacin ca. 8 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">B2 ca. 43 %, Niacin ca. 50 %, aus Hack, Rosenkohl und Reis</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">B2 ca. 0,8 mg, Niacin ca. 11 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">B2 ca. 60 %, Niacin ca. 70 %, aus Hack, Rosenkohl, Reis und neu: Champignons — sie bringen deutlich B2 und Niacin mit</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin D</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,5 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 3 %, sehr niedrig, in diesem Gericht fast nicht vorhanden</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,7 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 4 %, sehr niedrig, in diesem Gericht fast nicht vorhanden. Champignons bringen nur wenig Vitamin D2 dazu</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalium</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2.200 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 55 %, hauptsächlich aus Rosenkohl, Reis und Tomate</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2.000 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 60 %, hauptsächlich aus Rosenkohl, Champignons, Reis und Tomate — Champignons erhöhen den Wert leicht</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Calcium</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 250 – 300 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 25 bis 30 %, hauptsächlich aus Parmesan und Rosenkohl – Champignons tragen nur wenig Calcium bei</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eisen</td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 8 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 60 %, aus Rosenkohl und Hackfleisch, pflanzliches Eisen wird mit Vitamin C aus dem Rosenkohl besser aufgenommen</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 7 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 60 %, aus Rosenkohl und Hackfleisch, pflanzliches Eisen wird mit Vitamin C aus dem Rosenkohl besser aufgenommen. Champignons tragen nur wenig bei</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Zink</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 6 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 60 %, hauptsächlich aus Hackfleisch und Rosenkohl</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 60 %, hauptsächlich aus Hackfleisch und Rosenkohl, dazu etwas aus Champignons</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Selen</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 12 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 20 %, neu durch die Champignons — sie sind eine der wenigen pflanzlichen Selenquellen in diesem Gericht</td>
     </tr>
   </tbody>
 </table>
+
+***Hinweis:** Alle Werte sind Schätzungen. Grundlage sind die neuen Zutatenmengen für 2 Portionen: ca. 800 g Rosenkohl (ungeputzt), ca. 300 g Champignons (braun oder weiß), 1 Tomate, ca. 170 g Hackfleisch (halb und halb), 60 g Naturreis, 300 ml Wasser + 1 Brühwürfel, 2 EL Zucker (Blanchierwasser, größtenteils abgegossen), 2 EL Olivenöl, Gewürze, ca. 30 g Parmesan. Deckungsbeiträge beziehen sich auf übliche Tagesempfehlungen für Erwachsene.*
 
 ---
 
