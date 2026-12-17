@@ -201,9 +201,9 @@ Viel Gemüse, moderate Beilage, kleine Eiweißportion: eine ausgewogene und sät
   </tbody>
 </table>
 
-***Hinweis:** Alle Werte sind Schätzungen. Grundlage sind die neuen Zutatenmengen für 2 Portionen: ca. 800 g Rosenkohl (ungeputzt), ca. 300 g Champignons (braun oder weiß), 1 Tomate, ca. 170 g Hackfleisch (halb und halb), 60 g Naturreis, 300 ml Wasser + 1 Brühwürfel, 2 EL Zucker (Blanchierwasser), 2 EL Olivenöl, Gewürze, ca. 30 g Parmesan.*
+***Hinweis:** Alle Werte sind Schätzungen. Grundlage sind die Zutatenmengen für 2 Portionen: ca. 800 g Rosenkohl (ungeputzt), ca. 300 g Champignons (braun oder weiß), 1 Tomate, ca. 170 g Hackfleisch (halb und halb), 60 g Naturreis, 300 ml Wasser + 1 Brühwürfel, 2 EL Zucker (Blanchierwasser), 2 EL Olivenöl, Gewürze, ca. 30 g Parmesan.*
 
-<h3 style="font-family: sans-serif; font-size: 18px; font-weight: bold; margin-bottom: 15px;">Mikronährstoffe (Vitamine &amp; Mineralstoffe)</h3>
+<h3 style="font-family: sans-serif; font-size: 18px; font-weight: bold; margin-bottom: 15px;">Mikronährstoffe (für eine Portion)</h3>
 
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
@@ -267,7 +267,7 @@ Viel Gemüse, moderate Beilage, kleine Eiweißportion: eine ausgewogene und sät
   </tbody>
 </table>
 
-***Hinweis:** Alle Werte sind Schätzungen. Grundlage sind die neuen Zutatenmengen für 2 Portionen: ca. 800 g Rosenkohl (ungeputzt), ca. 300 g Champignons (braun oder weiß), 1 Tomate, ca. 170 g Hackfleisch (halb und halb), 60 g Naturreis, 300 ml Wasser + 1 Brühwürfel, 2 EL Zucker (Blanchierwasser, größtenteils abgegossen), 2 EL Olivenöl, Gewürze, ca. 30 g Parmesan. Deckungsbeiträge beziehen sich auf übliche Tagesempfehlungen für Erwachsene.*
+***Hinweis:** Alle Werte sind Schätzungen. Grundlage sind die Zutatenmengen für 2 Portionen: ca. 800 g Rosenkohl (ungeputzt), ca. 300 g Champignons (braun oder weiß), 1 Tomate, ca. 170 g Hackfleisch (halb und halb), 60 g Naturreis, 300 ml Wasser + 1 Brühwürfel, 2 EL Zucker (Blanchierwasser, größtenteils abgegossen), 2 EL Olivenöl, Gewürze, ca. 30 g Parmesan. Deckungsbeiträge beziehen sich auf übliche Tagesempfehlungen für Erwachsene.*
 
 ---
 
