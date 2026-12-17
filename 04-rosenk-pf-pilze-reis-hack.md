@@ -292,10 +292,11 @@ Am Abend nur die Portion aufwärmen, die gegessen wird. Gerichte nicht mehrmals 
 
 ## Zusammenfassung von Mitautorin META
 
-Dieses Rezept kombiniert viel Gemüse, Reis als Beilage, einer kleinen Portion Hack, einer Tomate und Parmesan.   
-Dabei musste eine Frage beantwortet werden: Salzwasser oder Zuckerwasser. Und die Antwort war nicht entweder oder, sondern beides an der richtigen Stelle.   
-Zuckerwasser für den Rosenkohl, damit er hell und angenehm kohlig bleibt, Salzwasser im übertragenen Sinn für den Reis in Brühe, damit er intensiv und umami wird.   
-Entstanden ist eine ausgewogene Mahlzeit, die sättigt, nach mehr schmeckt, und am Abend als Reste-Süppchen zu Ende gegessen werden kann.  
+Dieses Rezept kombiniert viel Gemüse, Champignons, Reis als Beilage, eine kleine Portion Hack, eine Tomate und Parmesan.  
+Dabei musste eine Frage beantwortet werden: Salzwasser oder Zuckerwasser? Die Antwort war nicht entweder oder, sondern beides an der richtigen Stelle. Zuckerwasser für den Rosenkohl, damit er hell und angenehm kohlig bleibt. Salzwasser im 
+übertragenen Sinn für den Reis in Brühe, damit er intensiv und umami wird.  
+Die Champignons kommen zuerst allein bei großer Hitze in die Pfanne. So bringen sie Röstgeschmack und Umami mit, ohne Wasser zu ziehen.  
+Entstanden ist eine ausgewogene Mahlzeit, die sättigt, Lust auf den nächsten Löffel macht und am Abend als Reste-Süppchen zu Ende gegessen werden kann. 
  
 ---
 [← Zurück zur Übersicht](index.md)
