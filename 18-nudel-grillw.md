@@ -1,6 +1,6 @@
 <h1 align="center">Kurt hat gekocht &nbsp; – &nbsp; Tomaten-Schicht-Pfanne<br>mit Grillwurst und leichter Asia Note</h1>
 
-![Zutaten für Fruchtige Nudelpfanne Asia-Note](assets/18-nudel-wurst-asia-01.jpg)
+![Zutaten](assets/18-nudel-wurst-asia-01.jpg)
 
 ### Zutaten für zwei Portionen
 
@@ -53,7 +53,7 @@ Am Tisch nach Geschmack mit Teriyaki Sauce würzen.<br>
 <table>
   <tr>
     <td align="center"> <i><b>Kurt’s Praxis Check: So schmeckt es dann</b><br><br>Die Teriyaki Sauce schafft den Rahmen.<br><br>Pilze und Würstchen sind ein gutes Paar.<br><br>Tomaten geben den Schmuck und die Nudeln füllen das Bild.<br><br><br><br>Text von Kurt<br>Bild generiert von META-KI</i></td>
-    <td><img src="assets/18-nudel-wurst-asia-11.jpg" alt="Servieren" width="712"></td>    
+    <td><img src="assets/18-nudel-wurst-asia-11.jpg" alt="So schmeckt es dann" width="712"></td>    
   </tr>
 </table>
 
@@ -173,7 +173,7 @@ Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gl
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,4 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">ca. 15 % (aus Geflügelgrillwurst, deutlich weniger als aus Hackfleisch)</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 15 % aus Geflügelgrillwurst</td>
     </tr>
     <tr>
       <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B6</td>
