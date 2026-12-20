@@ -8,7 +8,7 @@
 <table style="width:100%; border-collapse: collapse;">
 <tbody>
   <tr>
-    <td align="center"><font size="4"><b>Tomatenschichtpfannen<br>die Sommer- und Herbsthits</b></font></td>
+    <td align="center"><font size="4"><b>Tomaten-Schicht-Pfannen<br>die Sommer- und Herbsthits</b></font></td>
     <td align="center"><font size="4"><b>Cremes und Suppen<br>der Saison</b></font></td>
    </tr>
    <tr>
