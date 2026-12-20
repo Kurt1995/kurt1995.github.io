@@ -208,7 +208,7 @@ Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gl
   </tbody>
 </table>
 
-*Werte sind gerundet und als Schätzwerte zu verstehen.*
+*Die Werte sind gerundet und als Schätzwerte zu verstehen.*
 
 ---
 
