@@ -147,7 +147,7 @@ Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gl
   </tbody>
 </table>
 
-*Berechnungsgrundlage pro Portion: 275 g Tomaten, 140 g Champignons, 100 g BBQ Geflügelbratwurst, 60 g Spiralnudeln (Trockenmenge), 1 EL Olivenöl und ca. 1/2 TL Teriyaki-Sauce. Werte gerundet.*
+*Berechnungsgrundlage pro Portion: 275 g Tomaten, 140 g Champignons, 100 g BBQ Geflügelbratwurst,<br>60 g Spiralnudeln (Trockenmenge), 1 EL Olivenöl und ca. 1/2 TL Teriyaki-Sauce. Die Werte sind gerundet.*
 
 #### 2. Mikronährstoffe (bezogen auf die halbe Zutatenmenge)
 
@@ -208,7 +208,7 @@ Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gl
   </tbody>
 </table>
 
-*Werte gerundet und als Schätzwerte zu verstehen.*
+*Werte sind gerundet und als Schätzwerte zu verstehen.*
 
 ---
 
