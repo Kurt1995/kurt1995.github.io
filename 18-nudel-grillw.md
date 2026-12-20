@@ -41,24 +41,21 @@
 -	Die Pilze putzen, in grobe Stücke schneiden und darüber verteilen. Mutig mit schwarzem Pfeffer würzen. 
 - Die Grillwürstchen in Scheiben schneiden und hinzugeben. Sie werden vorher weder gegrillt noch gebraten (*sie sind aber von Haus aus vorgebrüht*). 
 - Mit den Nudeln bedecken. 
-- Ca. 8 Minuten bei mittlerer bis großer Hitze mit Deckel schmoren / garen. 
-*Bei Bedarf auf kleinster Stufe warmhalten.* 
+- Ca. 8 Minuten bei mittlerer bis großer Hitze mit Deckel schmoren / garen.<br>*Bei Bedarf auf kleinster Stufe warmhalten.* 
 
+<br>
+
+![Nudelpfanne Grillwurst](assets/18-nudel-wurst-asia-09.jpg)
+Am Tisch nach Geschmack mit Teriyaki Sauce würzen.<br>
+*(Vorsicht! Die Tomatenstücke bleiben unerwartet lange heiss!)*
 <br>
 
 <table>
   <tr>
-    <td><img src="assets/18-nudel-wurst-asia-08.jpg" alt="Servieren" width="712"></td>
-    <td align="center"> <i>und so soll es aussehen<br><br>die Tomaten sind nicht zu weich geschmort<br><br>die Pilze wurden im Dampf gegart<br><br>die Nudeln und die Wurststückchen sind durchgewärmt <br><br>und<br><br>am Pfannenboden haben sich<br>Tomaten- und Pilzsaft<br>zu einem leckeren Sud gesammelt</i></td>
+    <td align="center"> <i>Kurt’s Praxis Check: So schmeckt es dann<br><br>Die Teriyaki Sauce schafft den Rahmen.<br><br>Pilze und Würstchen sind ein gutes Paar.<br><br>Tomaten geben den Schmuck und die Nudeln füllen das Bild.<br><br><br><br>Text von Kurt<br>Bild generiert von META-KI</i></td>
+    <td><img src="assets/18-nudel-wurst-asia-11.jpg" alt="Servieren" width="712"></td>    
   </tr>
 </table>
-
----
-
-![Nudelpfanne Asia](assets/18-nudel-wurst-asia-09.jpg)
-Am Tisch nach Geschmack mit Teriyaki Sauce würzen.
-*(Vorsicht! Die Tomatenstücke bleiben unerwartet lange heiss!)*
-<br>
 
 ---
 
