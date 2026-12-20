@@ -92,114 +92,123 @@ Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gl
 
 ---
 
-### Nährwerte
-#### 1. Makronährstoffe (bezogen auf die gesamte Zutatenmenge) 
+### Nährwerte für eine Portion
+#### 1. Makronährstoffe (bezogen auf die halbe Zutatenmenge) 
 
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
     <tr style="border-bottom: 2px solid #000;">
-      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000;">Nährstoff</th>
-      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000;">Menge</th>
-      <th style="text-align: left; padding: 8px; border: 1px solid #000;">Anmerkung</th>
+      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge</th>
+      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Anmerkung</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Kalorien</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1100 kcal</td>
-      <td style="padding: 8px; border: 1px solid #000;">Vor allem durch Nudeln, Hack und Öl</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalorien</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 650 kcal</td>
+      <td style="padding: 8px; border: 1px solid #000;">Vor allem durch Nudeln, Grillwurst und Öl</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Eiweiß</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 55 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Sehr gut! Durch Fleisch, Nudeln und Pilze</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Eiweiß</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 29 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Sehr gut! Durch Grillwurst, Nudeln und Pilze</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Kohlenhydrate</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 95 g</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kohlenhydrate</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 59 g</td>
       <td style="padding: 8px; border: 1px solid #000;">Hauptenergiequelle durch Nudeln</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>davon Zucker</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 12 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Natürlich durch Tomaten</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">davon Zucker</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 13 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Vor allem natürlich durch Tomaten, dazu wenig aus Teriyaki</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Fett (gesamt)</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 55 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">2 EL Öl + Hackfleisch</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Fett (gesamt)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 35 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">1 EL Olivenöl + Geflügelgrillwurst</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Gesättigte Fettsäuren</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 15 g</td>
-      <td style="padding: 8px; border: 1px solid #000;">Durch das gemischte Hack</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Gesättigte Fettsäuren</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 8 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Vor allem durch die Grillwurst</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Ballaststoffe</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 10 g</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Ballaststoffe</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 7 g</td>
       <td style="padding: 8px; border: 1px solid #000;">Sehr gut durch große Gemüsemenge</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Salz</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,2 g</td>
+      <td style="padding: 8px; border: 1px solid #000;">Fast vollständig aus der Grillwurst, dazu Teriyaki</td>
     </tr>
   </tbody>
 </table>
 
-#### 2. Mikronährstoffe (bezogen auf die gesamte Zutatenmenge)
+*Berechnungsgrundlage pro Portion: 275 g Tomaten, 140 g Champignons, 100 g BBQ Geflügelbratwurst, 60 g Spiralnudeln (Trockenmenge), 1 EL Olivenöl und ca. 1/2 TL Teriyaki-Sauce. Werte gerundet.*
+
+#### 2. Mikronährstoffe (bezogen auf die halbe Zutatenmenge)
 
 <table style="width: 800px; border-collapse: collapse; font-family: sans-serif;">
   <thead>
     <tr style="border-bottom: 2px solid #000;">
-      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000;">Nährstoff</th>
-      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000;">Menge</th>
-      <th style="text-align: left; padding: 8px; border: 1px solid #000;">Deckungsbeitrag (Referenzwert Erwachsene/Tag)</th>
+      <th style="width: 170px; text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Nährstoff</th>
+      <th style="width: 170px; text-align: center; padding: 8px; border: 1px solid #000; font-weight: bold;">Menge</th>
+      <th style="text-align: left; padding: 8px; border: 1px solid #000; font-weight: bold;">Deckungsbeitrag (Referenzwert Erwachsene/Tag)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Vitamin C</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 65 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">65 % (hoher Gehalt durch Tomaten)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin C</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 30 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 40 % (hoher Gehalt durch Tomaten, Kochverlust eingerechnet)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Vitamin A (Beta-Carotin)</strong></td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin A (Beta-Carotin)</td>
       <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1,2 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">150 % (aus Tomaten)</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 15 % als Vitamin A verwertbar (aus Tomaten)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Vitamin B12</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,5 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">100 % (aus Hackfleisch)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B12</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,4 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 15 % (aus Geflügelgrillwurst, deutlich weniger als aus Hackfleisch)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Vitamin B6</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1,5 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">100 % (Hack, Pilze, Nudeln)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Vitamin B6</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 0,6 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 45 % (Grillwurst, Pilze, Nudeln)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Folat (B9)</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 120 µg</td>
-      <td style="padding: 8px; border: 1px solid #000;">60 % (Pilze, Tomaten, Nudeln)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Folat (B9)</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 90 µg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 45 % (Pilze, Tomaten, Nudeln)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Kalium</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1900 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">90 % (sehr hoch in Tomaten & Pilzen)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Kalium</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 1350 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 70 % (sehr hoch in Tomaten &amp; Pilzen)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Magnesium</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 150 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">40 % (Pilze, Nudeln)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Magnesium</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 95 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 25 % (Nudeln, Tomaten, Pilze)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Zink</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 5 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">50 % (aus Hackfleisch)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Zink</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 2,7 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">ca. 25 % (Grillwurst, Nudeln, Pilze)</td>
     </tr>
     <tr>
-      <td style="padding: 8px; border: 1px solid #000;"><strong>Lycopin</strong></td>
-      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 15 mg</td>
-      <td style="padding: 8px; border: 1px solid #000;">sehr hoch (durch gekochte Tomaten optimal verfügbar)</td>
+      <td style="padding: 8px; border: 1px solid #000; font-weight: bold;">Lycopin</td>
+      <td style="text-align: center; padding: 8px; border: 1px solid #000;">ca. 7 mg</td>
+      <td style="padding: 8px; border: 1px solid #000;">hoch (durch gekochte Tomaten optimal verfügbar)</td>
     </tr>
   </tbody>
 </table>
+
+*Werte pro Portion (halbe Zutatenmenge), gerundet und als Schätzwerte zu verstehen.*
 
 ---
 
