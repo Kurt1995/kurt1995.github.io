@@ -208,28 +208,17 @@ Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gl
   </tbody>
 </table>
 
-*Werte pro Portion (halbe Zutatenmenge), gerundet und als Schätzwerte zu verstehen.*
-
----
-
-### Kurt's Praxis Check: So schmeckt es dann
-
-Saftig, sehr saftig.  
-Die Sojasauce verbindet sich mit den weich geschmorten Tomaten zu einer lecker leichten Asia Note.  
-Die Pilzstücke sind groß genug geblieben. Sie heben sich deutlich heraus und setzen mit Biss und Geschmack einen eigenen Akzent.  
-Das Hackfleisch gibt würzige Tiefe und verstärkt den saftigen Eindruck.  
-Die Nudeln lieben den Sud und nehmen ihn gerne an. 
+*Werte gerundet und als Schätzwerte zu verstehen.*
 
 ---
 
 ### Zusammenfassung von Mitautorin META
 
-Eine durchdachte Schicht-Pfanne ohne Anbraten mit reiner Dampf-Garung - schonend und nährstofferhaltend.  
-Die große Gemüsemenge (500 g Tomaten + 300 g Pilze) sorgt für Volumen und Sättigung.  
-Das Meal-Prep der Nudeln ist clever:  
-Es verkürzt die Zubereitungszeit am Verzehrtag und liefert durch die resistente Stärke einen gesundheitlichen Vorteil.  
-Die Sojasauce bringt die Asia-Note in das Gericht und ermöglicht durch das Nachwürzen am Tisch ein bewusst dosiertes Salzen.  
-Ein Rezept mit einfachen Zutaten, kurzer Zubereitungszeit und überraschend viel Geschmack, das auch am Abend als Reste-Süppchen noch lecker ist.  
+Dieses Gericht lebt von einer besonderen Art der Zubereitung:  
+Die Technik der Tomaten-Schicht-Pfanne. Nichts wird gerührt und nichts gebraten.  
+In etwa 8 Minuten steigt der Tomatendampf durch alle Schichten, die Pilze garen, die Wurst wird sanft erwärmt und die Nudeln nehmen den würzigen Dampf auf.  
+Erst am Tisch kommt die Teriyaki-Sauce dazu. Ihre leichte Süße verbindet die BBQ-Note der Wurst mit der Säure der Tomaten.  
+Eine saftige Tomaten-Pilz-Pfanne mit Würstchennote, entstanden allein durch das Schichten, den Dampf und ein wenig Geduld unter dem Deckel. 
 
 ---
 [← Zurück zur Übersicht](index.md)
