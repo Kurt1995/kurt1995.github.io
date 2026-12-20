@@ -52,7 +52,7 @@ Am Tisch nach Geschmack mit Teriyaki Sauce würzen.<br>
 
 <table>
   <tr>
-    <td align="center"> <i>Kurt’s Praxis Check: So schmeckt es dann<br><br>Die Teriyaki Sauce schafft den Rahmen.<br><br>Pilze und Würstchen sind ein gutes Paar.<br><br>Tomaten geben den Schmuck und die Nudeln füllen das Bild.<br><br><br><br>Text von Kurt<br>Bild generiert von META-KI</i></td>
+    <td align="center"> <i><b>Kurt’s Praxis Check: So schmeckt es dann</b><br><br>Die Teriyaki Sauce schafft den Rahmen.<br><br>Pilze und Würstchen sind ein gutes Paar.<br><br>Tomaten geben den Schmuck und die Nudeln füllen das Bild.<br><br><br><br>Text von Kurt<br>Bild generiert von META-KI</i></td>
     <td><img src="assets/18-nudel-wurst-asia-11.jpg" alt="Servieren" width="712"></td>    
   </tr>
 </table>
