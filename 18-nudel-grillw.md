@@ -63,28 +63,32 @@ Am Tisch nach Geschmack mit Teriyaki Sauce würzen.<br>
 <table>
   <tr>
     <td><img src="assets/18-nudel-wurst-asia-10.jpg" alt="Servieren" width="712"></td>
-    <td align="center"> <i>Sollte von der Pfanne am Mittag etwas übrig bleiben,<br>lässt sich daraus mit minimalem Aufwand eine leichte Abendvariante zaubern.<br><br>Schnelle Zubereitung:<br><br>Basis: Die verbliebenen Reste (Gemüse, 
-Nudeln und Fleisch)<br>in eine Suppenschale geben.<br><br>Aufgießen: Mit heißer Brühe aufgießen und servieren. </i></td>
+    <td align="center"> <i>Sollte von der Pfanne am Mittag etwas übrig bleiben,<br>lässt sich daraus mit minimalem Aufwand eine leichte Abendvariante zaubern.<br><br>Schnelle Zubereitung:<br><br>Die verbliebenen Reste (Gemüse, 
+Nudeln und Fleisch)<br>in eine Suppenschale geben.<br><br>Ca. 1 min in der Mikrowelle vorwärmen.<br><br>Mit heißer Brühe aufgießen und servieren. </i></td>
   </tr>
 </table>
 
-*Hinweis bei Resten mit Hack + Pilzen + Nudeln:  
-Reste 30 Min. ohne Deckel abdampfen lassen, dann abgedeckt in den Kühlschrank (max. 24h). Abends mit sprudelnd kochender Brühe aufgießen, 2-3 Min. ziehen lassen, gut umrühren - bis es durchgehend dampfend heiß ist (>70°C).  
+*Hinweis bei Resten mit Fleisch + Pilzen + Nudeln:  
+Reste einige Minuten ohne Deckel abdampfen lassen, dann abgedeckt in den Kühlschrank (max. 24h). Abends mit sprudelnd kochender Brühe aufgießen, gut umrühren - bis es durchgehend heiß ist.  
 **Reste nicht bei Zimmertemperatur aufbewahren!***
 
 ---
 
 ### META's Gesundheitscheck: Warum dieses Gericht punktet
 
-Diese Schicht-Pfanne ist mehr als nur schnell zubereitet – sie ist ein wahres Nährstoffkraftpaket.  
-Die reine Dampf-Garung ohne Anbraten schont nicht nur die Zutaten, sondern verhindert auch die Bildung unerwünschter Röststoffe.  
-Alle Nährstoffe und Aromen bleiben im Gericht erhalten.  
+Diese Schicht-Pfanne punktet vor allem durch ihre große Gemüsemenge.  
+500 bis 600 g Tomaten und 250 bis 300 g Champignons machen satt, ohne dass die Pfanne schwer wird.  
+Dabei wird nichts angebraten: Alles gart beziehungsweise erwärmt sich im Dampf unter dem Deckel.  
+Der Tomaten-Pilz-Sud bleibt im Gericht und wird von den Nudeln aufgenommen.  
 Besondere Stärken: 
-- Lycopin-Power: Durch das Erhitzen der Tomaten wird das sekundäre Pflanzenstoff Lycopin besonders gut für den Körper verfügbar – ein starker Antioxidans für Zellschutz und Herzgesundheit. 
-- Kalium-Reichtum: Die Kombination aus Tomaten und Champignons liefert außergewöhnlich viel Kalium, das zur Regulierung des Blutdrucks beiträgt.
-- Komplette B-Vitamine:  Das Hackfleisch deckt den Tagesbedarf an B12, Pilze und Nudeln liefern B6 und Folat.
-- Volumen ohne Reue: 800 g Gemüse pro Pfanne = enorme Sättigung bei moderater Kaloriendichte. 
-- Resistente Stärke: Die vorgekochten, tiefgefrorenen und wieder aufgetauten Nudeln enthalten resistente Stärke, gut für die Darmgesundheit. 
+- **Lycopin aus den Tomaten:** Durch das Erhitzen wird der rote Pflanzenstoff besser verfügbar. Das Olivenöl hilft bei der Aufnahme. 
+- **Viel Kalium und Ballaststoffe:** Tomaten und Champignons liefern beides reichlich und sorgen für Volumen und Sättigung.
+- **Eiweiß aus der Geflügelgrillwurst:** Sie macht die Pfanne zur vollständigen Mahlzeit, bleibt aber ein verarbeitetes Fleischprodukt mit Salz und Fett.
+- **Teriyaki erst am Tisch:** So lässt sich die süß-salzige Würze bewusst dosieren, zumal die Wurst bereits gewürzt ist. 
+- **Resistente Stärke:** Die vorgekochten, tiefgefrorenen und wieder aufgetauten Nudeln enthalten resistente Stärke, gut für die Darmgesundheit. 
+
+Unterm Strich: eine gemüsebetonte Pfanne mit Würstchennote.  
+Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gleicht das gut aus.
 
 ---
 
