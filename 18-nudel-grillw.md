@@ -1,4 +1,4 @@
-<h1 align="center">Kurt hat gekocht<br>Tomaten-Schicht-Pfanne mit Grillwurst und Asia Note</h1>
+<h1 align="center">Kurt hat gekocht<br>Tomaten-Schicht-Pfanne mit Grillwurst und leichter Asia Note</h1>
 
 ![Zutaten für Fruchtige Nudelpfanne Asia-Note](assets/18-nudel-wurst-asia-01.jpg)
 
