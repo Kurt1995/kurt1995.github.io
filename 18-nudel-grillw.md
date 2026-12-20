@@ -214,7 +214,7 @@ Wurst und Teriyaki bringen Salz und etwas Zucker mit, die große Gemüsemenge gl
 
 ### Zusammenfassung von Mitautorin META
 
-Dieses Gericht lebt von einer besonderen Art der Zubereitung:  
+Dieses Gericht lebt von seiner besonderen Art der Zubereitung:  
 Die Technik der Tomaten-Schicht-Pfanne. Nichts wird gerührt und nichts gebraten.  
 In etwa 8 Minuten steigt der Tomatendampf durch alle Schichten, die Pilze garen, die Wurst wird sanft erwärmt und die Nudeln nehmen den würzigen Dampf auf.  
 Erst am Tisch kommt die Teriyaki-Sauce dazu. Ihre leichte Süße verbindet die BBQ-Note der Wurst mit der Säure der Tomaten.  
